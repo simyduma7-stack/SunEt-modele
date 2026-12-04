@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><script type="module">
+import { pipeline, env } from './transformers.min.js';
+env.allowRemoteModels = false; env.allowLocalModels = true; env.useBrowserCache = false;
+env.localModelPath = new URL('./models/', location.href).href;
+env.backends.onnx.wasm.numThreads = 1; env.backends.onnx.wasm.wasmPaths = new URL('./', location.href).href;
+const cache = {};
+window.transcribe = async (model, url) => {
+  cache[model] ||= await pipeline('automatic-speech-recognition', model, { quantized: true });
+  const buf = await (await fetch(url)).arrayBuffer();
+  const b = await new OfflineAudioContext(1, 1, 16000).decodeAudioData(buf);
+  const t0 = performance.now();
+  const r = await cache[model](b.getChannelData(0), { language: 'romanian', task: 'transcribe', chunk_length_s: 25, stride_length_s: 4, do_sample: false, num_beams: 1 });
+  return { text: r.text.trim(), ms: Math.round(performance.now() - t0) };
+};
+window.ready = true;
+</script>
