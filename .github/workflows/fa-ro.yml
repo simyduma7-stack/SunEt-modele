@@ -1,0 +1,27 @@
+name: Model aliniere fonetică română (fa-ro)
+
+on:
+  push:
+    paths: ['.github/workflows/fa-ro.yml', 'tools/fa/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Export ONNX int8 (gigant/romanian-wav2vec2, Apache-2.0)
+        run: |
+          pip install -q torch==2.3.1 --index-url https://download.pytorch.org/whl/cpu && pip install -q transformers==4.41.2 onnx==1.16.1 onnxruntime==1.18.0 "numpy<2" huggingface_hub
+          FA_MODEL=gigant/romanian-wav2vec2 python tools/fa/export.py 2>&1 | grep -v Warning
+      - name: Publică modelul
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          cd rel && sha256sum * > SHA256SUMS.txt && cat SHA256SUMS.txt
+          gh release delete fa-ro-v1 -y --cleanup-tag 2>/dev/null || true
+          gh release create fa-ro-v1 * --title "Aliniere fonetică română (fa-ro-v1)" --notes "gigant/romanian-wav2vec2 (Apache-2.0; bază facebook/wav2vec2-xls-r-300m, Apache-2.0; date de antrenare: Common Voice 8.0 ro, CC0, și RSS 0.8.1, CC BY-SA), convertit în ONNX int8. Folosit de SunEt pentru Lip-sync ciuche. Revizia exactă și conversia sunt în provenance.json."
