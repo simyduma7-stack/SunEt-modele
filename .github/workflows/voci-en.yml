@@ -1,0 +1,41 @@
+name: Voci engleze libere → timbre pentru română
+
+on:
+  push:
+    paths: ['.github/workflows/voci-en.yml', 'tools/voci/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  voci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      TEXT: "Bună ziua! Mă bucur să te cunosc. Astăzi îți spun o poveste despre un motan curios care locuia într-o casă mare."
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q onnxruntime==1.18.0 "numpy<2" librosa soundfile praat-parselmouth faster-whisper supertonic piper-tts
+      - run: python tools/voci/download_openvoice.py && ls -la ov
+      - name: Voci de bază românești (Supertonic F2, Piper Mihai)
+        run: |
+          python tools/voci/base_ro.py "$TEXT"
+          curl -sL -o mihai.onnx https://huggingface.co/rhasspy/piper-voices/resolve/main/ro/ro_RO/mihai/medium/ro_RO-mihai-medium.onnx
+          curl -sL -o mihai.onnx.json https://huggingface.co/rhasspy/piper-voices/resolve/main/ro/ro_RO/mihai/medium/ro_RO-mihai-medium.onnx.json
+          echo "$TEXT" | piper -m mihai.onnx -f base_m.wav
+      - name: LibriTTS-R test-clean și dev-clean (CC BY 4.0)
+        run: |
+          curl -sL https://www.openslr.org/resources/141/test_clean.tar.gz | tar xz -C /tmp
+          curl -sL https://www.openslr.org/resources/141/dev_clean.tar.gz | tar xz -C /tmp
+          du -sh /tmp/LibriTTS_R
+      - run: python tools/voci/en_voices.py /tmp/LibriTTS_R base_f.wav base_m.wav "$TEXT"
+      - name: Publică
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          cd out && cp ../base_f.wav mostre/baza_femeie.wav && cp ../base_m.wav mostre/baza_barbat.wav && cd mostre && zip -q ../mostre.zip * && cd ..
+          gh release delete voci-en-v1 -y --cleanup-tag 2>/dev/null || true
+          gh release create voci-en-v1 voci_en.json raport.md mostre.zip mostre/*.mp3 --prerelease --title "Timbre noi din voci engleze libere (test)" --notes-file raport.md
