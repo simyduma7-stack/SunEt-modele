@@ -45,8 +45,11 @@ if os.environ.get('FLEURS'):  # FLEURS: fără id de vorbitor; fiecare înregist
     files = sorted(glob.glob(LIB + '/**/*.wav', recursive=True)); random.Random(3).shuffle(files)
     per = {'F': 0, 'M': 0}
     for p in files:  # cel mult 45 de candidați pe gen, înregistrări de cel puțin 8 s
-        sid = os.path.basename(p)[:-4]; g = GEN.get(sid)
-        if g not in per or per[g] >= 45 or sf.info(p).duration < 8: continue
+        # genul din tsv FLEURS ro_ro e „MALE” la toate rândurile (etichetă greșită): genul se ia din tonul vocii
+        sid = os.path.basename(p)[:-4]
+        if sf.info(p).duration < 8: continue
+        f = f0of(load(p)[:22050 * 8]); g = 'F' if f > 165 else 'M' if f > 0 else None; GEN[sid] = g
+        if g not in per or per[g] >= 45: continue
         per[g] += 1; spk[sid] = [p]
     import collections; print('candidați', per, 'gen în tsv:', collections.Counter(GEN.values()), flush=True)
     if not per['F']: print('exemplu rând tsv:', open(glob.glob(LIB + '/*.tsv')[0], encoding='utf-8').readline()[:600], flush=True)
@@ -63,7 +66,7 @@ for sid, files in spk.items():
         y = load(p); parts.append(y); tot += len(y)
         if tot > 22050 * 20: break
     if tot < 22050 * 8: continue
-    y = np.concatenate(parts); t = se(y); f0 = f0of(y); g = GEN.get(sid) or ('F' if f0 > 165 else 'M')
+    y = np.concatenate(parts); t = se(y); f0 = f0of(y); g = 'F' if f0 > 165 else 'M'
     base, src = (bf, sf_) if g == 'F' else (bm, sm_)
     z = norm(convert(base, src, t)); w = wer(TEXT, transcribe(z)); zf = f0of(z); c = cos(se(z), t)
     rows.append(dict(id=sid, g=g, f0=round(f0), f0_ro=round(zf), wer=round(w, 3), sim=round(c, 3), emb=t.reshape(-1)))
