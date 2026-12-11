@@ -48,7 +48,8 @@ if os.environ.get('FLEURS'):  # FLEURS: fără id de vorbitor; fiecare înregist
         sid = os.path.basename(p)[:-4]; g = GEN.get(sid)
         if g not in per or per[g] >= 45 or sf.info(p).duration < 8: continue
         per[g] += 1; spk[sid] = [p]
-    print('candidați', per, 'gen cunoscut pentru', len(GEN), 'fișiere', flush=True)
+    import collections; print('candidați', per, 'gen în tsv:', collections.Counter(GEN.values()), flush=True)
+    if not per['F']: print('exemplu rând tsv:', open(glob.glob(LIB + '/*.tsv')[0], encoding='utf-8').readline()[:600], flush=True)
 else:
   for p in sorted(glob.glob(LIB + '/**/*.wav', recursive=True)):
     sid = os.path.basename(p).split('_')[0]; spk.setdefault(sid, []).append(p)
