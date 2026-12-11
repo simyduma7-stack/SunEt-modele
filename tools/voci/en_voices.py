@@ -41,8 +41,13 @@ if os.environ.get('FLEURS'):  # FLEURS: fără id de vorbitor; fiecare înregist
         for line in open(tsv, encoding='utf-8'):
             c = line.rstrip('\n').split('\t')
             if len(c) >= 7: GEN[c[1].replace('.wav', '')] = 'F' if c[6].upper().startswith('F') else 'M'
-    for p in sorted(glob.glob(LIB + '/**/*.wav', recursive=True)):
-        sid = os.path.basename(p)[:-4]; spk[sid] = [p]
+    files = sorted(glob.glob(LIB + '/**/*.wav', recursive=True)); random.Random(3).shuffle(files)
+    per = {'F': 0, 'M': 0}
+    for p in files:  # cel mult 45 de candidați pe gen, înregistrări de cel puțin 8 s
+        sid = os.path.basename(p)[:-4]; g = GEN.get(sid)
+        if g not in per or per[g] >= 45 or sf.info(p).duration < 8: continue
+        per[g] += 1; spk[sid] = [p]
+    print('candidați', per, flush=True)
 else:
   for p in sorted(glob.glob(LIB + '/**/*.wav', recursive=True)):
     sid = os.path.basename(p).split('_')[0]; spk.setdefault(sid, []).append(p)
