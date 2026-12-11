@@ -35,19 +35,28 @@ def transcribe(y):
     sf.write('/tmp/a.wav', y, 22050); return ' '.join(s.text for s in asr.transcribe('/tmp/a.wav', language='ro', beam_size=3)[0])
 # vorbitori: ~20 s de citit curat fiecare
 spk = {}
-for p in sorted(glob.glob(LIB + '/**/*.wav', recursive=True)):
+GEN = {}
+if os.environ.get('FLEURS'):  # FLEURS: fără id de vorbitor; fiecare înregistrare (≥8 s) e un candidat, genul vine din tsv
+    for tsv in glob.glob(LIB + '/*.tsv'):
+        for line in open(tsv, encoding='utf-8'):
+            c = line.rstrip('\n').split('\t')
+            if len(c) >= 7: GEN[c[1].replace('.wav', '')] = 'F' if c[6].upper().startswith('F') else 'M'
+    for p in sorted(glob.glob(LIB + '/**/*.wav', recursive=True)):
+        sid = os.path.basename(p)[:-4]; spk[sid] = [p]
+else:
+  for p in sorted(glob.glob(LIB + '/**/*.wav', recursive=True)):
     sid = os.path.basename(p).split('_')[0]; spk.setdefault(sid, []).append(p)
 print('vorbitori', len(spk), flush=True)
 bf, bm = load(BASEF), load(BASEM); sf_, sm_ = se(bf), se(bm)
 werF0, werM0 = wer(TEXT, transcribe(bf)), wer(TEXT, transcribe(bm)); print('WER voci de bază', werF0, werM0, flush=True)
 rows = []
 for sid, files in spk.items():
-    random.Random(int(sid)).shuffle(files); parts, tot = [], 0
+    random.Random(hash(sid) % 1000).shuffle(files); parts, tot = [], 0
     for p in files:
         y = load(p); parts.append(y); tot += len(y)
         if tot > 22050 * 20: break
     if tot < 22050 * 8: continue
-    y = np.concatenate(parts); t = se(y); f0 = f0of(y); g = 'F' if f0 > 165 else 'M'
+    y = np.concatenate(parts); t = se(y); f0 = f0of(y); g = GEN.get(sid) or ('F' if f0 > 165 else 'M')
     base, src = (bf, sf_) if g == 'F' else (bm, sm_)
     z = norm(convert(base, src, t)); w = wer(TEXT, transcribe(z)); zf = f0of(z); c = cos(se(z), t)
     rows.append(dict(id=sid, g=g, f0=round(f0), f0_ro=round(zf), wer=round(w, 3), sim=round(c, 3), emb=t.reshape(-1)))
@@ -63,12 +72,13 @@ for g in 'FM':
         sel.append(best)
     pick += sel
 NAMES = {'F': ['Ilinca', 'Corina', 'Daria', 'Sorina', 'Teodora', 'Livia', 'Oana', 'Raluca', 'Simina', 'Irina'], 'M': ['Matei', 'Tudor', 'Sorin', 'Vlad', 'Horia', 'Petru', 'Liviu', 'Costin', 'Dorin', 'Emil']}
+if os.environ.get('FLEURS'): NAMES = {'F': ['Ana', 'Elena', 'Cristina', 'Gabriela', 'Mihaela', 'Alina', 'Bianca', 'Diana', 'Adina', 'Roxana'], 'M': ['Alexandru', 'Cosmin', 'Florin', 'Gabriel', 'Ionel', 'Mircea', 'Ovidiu', 'Paul', 'Remus', 'Ștefan']}
 out = {}
 for g in 'FM':
     for k, r in enumerate(sorted([r for r in pick if r['g'] == g], key=lambda r: -r['f0'])):
-        key = 'en:' + NAMES[g][k].lower(); out[key] = dict(name=NAMES[g][k], g=g, f0=r['f0_ro'], src=f"LibriTTS-R speaker {r['id']}", wer=r['wer'], sim=r['sim'], emb=[round(float(x), 5) for x in r['emb']])
+        key = ('fl:' if os.environ.get('FLEURS') else 'en:') + NAMES[g][k].lower().replace('ș','s'); out[key] = dict(name=NAMES[g][k], g=g, f0=r['f0_ro'], src=(f"FLEURS ro_ro {r['id']}" if os.environ.get('FLEURS') else f"LibriTTS-R speaker {r['id']}"), wer=r['wer'], sim=r['sim'], emb=[round(float(x), 5) for x in r['emb']])
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', f"{OUT}/{r['id']}.wav", '-b:a', '128k', f"{OUT}/mostre/{NAMES[g][k]}_{g}_{r['f0_ro']}Hz.mp3"], check=True)
-json.dump(out, open(f'{OUT}/voci_en.json', 'w'), ensure_ascii=False)
+json.dump(out, open(f'{OUT}/voci.json', 'w'), ensure_ascii=False)
 with open(f'{OUT}/raport.md', 'w') as fh:
     fh.write(f'# Timbre din LibriTTS-R (CC BY 4.0) pe vorbire românească\n\nVorbitori analizați: {len(rows)}. WER voci de bază fără conversie: femeie {werF0:.2f}, bărbat {werM0:.2f}.\n\n| Nume | Gen | F0 în română | WER | Asemănare | Sursă |\n|---|---|---|---|---|---|\n')
     for k, v in out.items(): fh.write(f"| {v['name']} | {v['g']} | {v['f0']} Hz | {v['wer']:.2f} | {v['sim']:.2f} | {v['src']} |\n")

@@ -1,8 +1,6 @@
 name: Voci engleze libere → timbre pentru română
 
 on:
-  push:
-    paths: ['.github/workflows/voci-en.yml', 'tools/voci/**']
   workflow_dispatch:
 
 permissions:
