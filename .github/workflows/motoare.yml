@@ -1,20 +1,21 @@
 name: Experiment 02 — motoare vocale alternative (doar pentru teste)
 
 on:
-  push:
-    paths: ['motoare-in/**', 'motoare/**', '.github/workflows/motoare.yml']
   workflow_dispatch:
+    inputs:
+      engine: { description: 'zonos3 | zonos2 | all', default: 'all' }
 
 permissions:
   contents: write
 
-concurrency: { group: motoare, cancel-in-progress: false }
 
 env:
   Z3_COMMIT: 77a3bafdeb2eb2b99d1c15d2bf3339b6062bfc74
 
 jobs:
   zonos3:
+    if: inputs.engine == 'all' || inputs.engine == 'zonos3'
+    concurrency: { group: motoare-zonos3, cancel-in-progress: false }
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -52,6 +53,8 @@ jobs:
           git add motoare-out && git commit -qm "Experiment 02: ZONOS3-Mini" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done || echo "nimic nou"
 
   zonos2:
+    if: inputs.engine == 'all' || inputs.engine == 'zonos2'
+    concurrency: { group: motoare-zonos2, cancel-in-progress: false }
     runs-on: ubuntu-latest
     timeout-minutes: 340
     steps:

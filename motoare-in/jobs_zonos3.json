@@ -27,7 +27,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Nu pot să cred că ai făcut asta din nou."
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -67,17 +69,12 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.happy": 3,
-       "expressive.expressive": 4
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.happy": 3,
+     "expressive.expressive": 4
+    },
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -117,17 +114,12 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.sad": 5,
-       "delivery.tempo": -0.5
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.sad": 5,
+     "delivery.tempo": -0.5
+    },
+    "laci": true,
+    "max_tokens": 125
    },
    "segments": [
     {
@@ -167,17 +159,12 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.angry": 3,
-       "delivery.loud": 1
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.angry": 3,
+     "delivery.loud": 1
+    },
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -217,17 +204,12 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.scared": 8,
-       "delivery.tempo": 0.5
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.scared": 8,
+     "delivery.tempo": 0.5
+    },
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -267,17 +249,12 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.surprised": 3,
-       "expressive.expressive": 6
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.surprised": 3,
+     "expressive.expressive": 6
+    },
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -317,18 +294,13 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "expressive.expressive": 4,
-       "delivery.conversational": 3,
-       "delivery.tempo": -0.5
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "expressive.expressive": 4,
+     "delivery.conversational": 3,
+     "delivery.tempo": -0.5
+    },
+    "laci": true,
+    "max_tokens": 125
    },
    "segments": [
     {
@@ -370,18 +342,13 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.disgusted": 2,
-       "delivery.tempo": -0.7,
-       "expressive.expressive": 3
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.disgusted": 2,
+     "delivery.tempo": -0.7,
+     "expressive.expressive": 3
+    },
+    "laci": true,
+    "max_tokens": 134
    },
    "segments": [
     {
@@ -423,16 +390,11 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "delivery.whisper": 1.5
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "delivery.whisper": 1.5
+    },
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -472,17 +434,12 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "delivery.loud": 1.5,
-       "mood.arousal": 2
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "delivery.loud": 1.5,
+     "mood.arousal": 2
+    },
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -522,17 +479,12 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "disfluency.disfluent": 8,
-       "emotions.confused": 2
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "disfluency.disfluent": 8,
+     "emotions.confused": 2
+    },
+    "laci": true,
+    "max_tokens": 142
    },
    "segments": [
     {
@@ -594,7 +546,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 121
    },
    "segments": [
     {
@@ -664,7 +618,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 159
    },
    "segments": [
     {
@@ -711,8 +667,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "controls_cfg_scale": 1.5,
-    "text": "Nu pot să cred că ai făcut asta din nou."
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -753,17 +710,11 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.happy": 3,
-       "expressive.expressive": 4
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.happy": 3,
+     "expressive.expressive": 4
+    },
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -804,17 +755,11 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.sad": 5,
-       "delivery.tempo": -0.5
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.sad": 5,
+     "delivery.tempo": -0.5
+    },
+    "max_tokens": 125
    },
    "segments": [
     {
@@ -855,17 +800,11 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.angry": 3,
-       "delivery.loud": 1
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.angry": 3,
+     "delivery.loud": 1
+    },
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -906,17 +845,11 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.scared": 8,
-       "delivery.tempo": 0.5
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.scared": 8,
+     "delivery.tempo": 0.5
+    },
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -957,17 +890,11 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.surprised": 3,
-       "expressive.expressive": 6
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.surprised": 3,
+     "expressive.expressive": 6
+    },
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -1008,18 +935,12 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "expressive.expressive": 4,
-       "delivery.conversational": 3,
-       "delivery.tempo": -0.5
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "expressive.expressive": 4,
+     "delivery.conversational": 3,
+     "delivery.tempo": -0.5
+    },
+    "max_tokens": 125
    },
    "segments": [
     {
@@ -1062,18 +983,12 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.disgusted": 2,
-       "delivery.tempo": -0.7,
-       "expressive.expressive": 3
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.disgusted": 2,
+     "delivery.tempo": -0.7,
+     "expressive.expressive": 3
+    },
+    "max_tokens": 134
    },
    "segments": [
     {
@@ -1116,16 +1031,10 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "delivery.whisper": 1.5
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "delivery.whisper": 1.5
+    },
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -1166,17 +1075,11 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "delivery.loud": 1.5,
-       "mood.arousal": 2
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "delivery.loud": 1.5,
+     "mood.arousal": 2
+    },
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -1217,17 +1120,11 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "disfluency.disfluent": 8,
-       "emotions.confused": 2
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "disfluency.disfluent": 8,
+     "emotions.confused": 2
+    },
+    "max_tokens": 142
    },
    "segments": [
     {
@@ -1270,7 +1167,6 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou! Ha-ha-ha!",
     "control_spans": [
      {
@@ -1290,7 +1186,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 121
    },
    "segments": [
     {
@@ -1341,7 +1239,6 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "controls_cfg_scale": 1.5,
     "text": "Of… Nu pot să cred că ai făcut asta din nou.",
     "control_spans": [
      {
@@ -1361,7 +1258,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 159
    },
    "segments": [
     {
@@ -1491,7 +1390,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 311
    },
    "segments": [
     {
@@ -1610,7 +1511,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 127
    },
    "chunks": [
     {
@@ -1621,18 +1524,13 @@
       "speaker_mode": "embedding",
       "seed": 7,
       "text": "Serios?",
-      "control_spans": [
-       {
-        "start": 0,
-        "end": 7,
-        "controls": {
-         "expressive.expressive": 4,
-         "delivery.conversational": 3,
-         "delivery.tempo": -0.5
-        }
-       }
-      ],
-      "control_span_follow": "reading"
+      "controls": {
+       "expressive.expressive": 4,
+       "delivery.conversational": 3,
+       "delivery.tempo": -0.5
+      },
+      "laci": true,
+      "max_tokens": 46
      },
      "gapMs": 500
     },
@@ -1663,7 +1561,9 @@
         }
        }
       ],
-      "control_span_follow": "reading"
+      "control_span_follow": "reading",
+      "laci": true,
+      "max_tokens": 108
      },
      "gapMs": 0
     }
@@ -1724,7 +1624,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Nu pot să cred că ai făcut asta din nou."
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -1765,7 +1667,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Mâine plecăm la bunici cu trenul de dimineață."
+    "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+    "laci": true,
+    "max_tokens": 114
    },
    "segments": [
     {
@@ -1806,7 +1710,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Am deschis ușa și am văzut cutia de pe masă."
+    "text": "Am deschis ușa și am văzut cutia de pe masă.",
+    "laci": true,
+    "max_tokens": 110
    },
    "segments": [
     {
@@ -1847,7 +1753,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Ai venit exact la timp."
+    "text": "Ai venit exact la timp.",
+    "laci": true,
+    "max_tokens": 69
    },
    "segments": [
     {
@@ -1888,7 +1796,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Nu pot să cred că ai făcut asta din nou."
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -1929,7 +1839,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Nu pot să cred că ai făcut asta din nou."
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -1970,7 +1882,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Mâine plecăm la bunici cu trenul de dimineață."
+    "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+    "laci": true,
+    "max_tokens": 114
    },
    "segments": [
     {
@@ -2011,7 +1925,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Mâine plecăm la bunici cu trenul de dimineață."
+    "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+    "laci": true,
+    "max_tokens": 114
    },
    "segments": [
     {
@@ -2052,7 +1968,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Am deschis ușa și am văzut cutia de pe masă."
+    "text": "Am deschis ușa și am văzut cutia de pe masă.",
+    "laci": true,
+    "max_tokens": 110
    },
    "segments": [
     {
@@ -2093,7 +2011,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Am deschis ușa și am văzut cutia de pe masă."
+    "text": "Am deschis ușa și am văzut cutia de pe masă.",
+    "laci": true,
+    "max_tokens": 110
    },
    "segments": [
     {
@@ -2134,7 +2054,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Ai venit exact la timp."
+    "text": "Ai venit exact la timp.",
+    "laci": true,
+    "max_tokens": 69
    },
    "segments": [
     {
@@ -2175,7 +2097,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Ai venit exact la timp."
+    "text": "Ai venit exact la timp.",
+    "laci": true,
+    "max_tokens": 69
    },
    "segments": [
     {
@@ -2214,7 +2138,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Nu pot să cred că ai făcut asta din nou."
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -2254,17 +2180,12 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.happy": 3,
-       "expressive.expressive": 4
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.happy": 3,
+     "expressive.expressive": 4
+    },
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -2304,17 +2225,12 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.sad": 5,
-       "delivery.tempo": -0.5
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.sad": 5,
+     "delivery.tempo": -0.5
+    },
+    "laci": true,
+    "max_tokens": 125
    },
    "segments": [
     {
@@ -2354,17 +2270,12 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.angry": 3,
-       "delivery.loud": 1
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.angry": 3,
+     "delivery.loud": 1
+    },
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -2404,17 +2315,12 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.scared": 8,
-       "delivery.tempo": 0.5
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.scared": 8,
+     "delivery.tempo": 0.5
+    },
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -2454,17 +2360,12 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.surprised": 3,
-       "expressive.expressive": 6
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.surprised": 3,
+     "expressive.expressive": 6
+    },
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -2504,18 +2405,13 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "expressive.expressive": 4,
-       "delivery.conversational": 3,
-       "delivery.tempo": -0.5
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "expressive.expressive": 4,
+     "delivery.conversational": 3,
+     "delivery.tempo": -0.5
+    },
+    "laci": true,
+    "max_tokens": 125
    },
    "segments": [
     {
@@ -2557,18 +2453,13 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.disgusted": 2,
-       "delivery.tempo": -0.7,
-       "expressive.expressive": 3
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.disgusted": 2,
+     "delivery.tempo": -0.7,
+     "expressive.expressive": 3
+    },
+    "laci": true,
+    "max_tokens": 134
    },
    "segments": [
     {
@@ -2610,16 +2501,11 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "delivery.whisper": 1.5
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "delivery.whisper": 1.5
+    },
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -2659,17 +2545,12 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "delivery.loud": 1.5,
-       "mood.arousal": 2
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "delivery.loud": 1.5,
+     "mood.arousal": 2
+    },
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -2709,17 +2590,12 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "disfluency.disfluent": 8,
-       "emotions.confused": 2
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "disfluency.disfluent": 8,
+     "emotions.confused": 2
+    },
+    "laci": true,
+    "max_tokens": 142
    },
    "segments": [
     {
@@ -2781,7 +2657,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 121
    },
    "segments": [
     {
@@ -2851,7 +2729,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 159
    },
    "segments": [
     {
@@ -2898,8 +2778,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "controls_cfg_scale": 1.5,
-    "text": "Nu pot să cred că ai făcut asta din nou."
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -2940,17 +2821,11 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.happy": 3,
-       "expressive.expressive": 4
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.happy": 3,
+     "expressive.expressive": 4
+    },
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -2991,17 +2866,11 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.sad": 5,
-       "delivery.tempo": -0.5
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.sad": 5,
+     "delivery.tempo": -0.5
+    },
+    "max_tokens": 125
    },
    "segments": [
     {
@@ -3042,17 +2911,11 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.angry": 3,
-       "delivery.loud": 1
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.angry": 3,
+     "delivery.loud": 1
+    },
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -3093,17 +2956,11 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.scared": 8,
-       "delivery.tempo": 0.5
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.scared": 8,
+     "delivery.tempo": 0.5
+    },
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -3144,17 +3001,11 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.surprised": 3,
-       "expressive.expressive": 6
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.surprised": 3,
+     "expressive.expressive": 6
+    },
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -3195,18 +3046,12 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "expressive.expressive": 4,
-       "delivery.conversational": 3,
-       "delivery.tempo": -0.5
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "expressive.expressive": 4,
+     "delivery.conversational": 3,
+     "delivery.tempo": -0.5
+    },
+    "max_tokens": 125
    },
    "segments": [
     {
@@ -3249,18 +3094,12 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "emotions.disgusted": 2,
-       "delivery.tempo": -0.7,
-       "expressive.expressive": 3
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.disgusted": 2,
+     "delivery.tempo": -0.7,
+     "expressive.expressive": 3
+    },
+    "max_tokens": 134
    },
    "segments": [
     {
@@ -3303,16 +3142,10 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "delivery.whisper": 1.5
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "delivery.whisper": 1.5
+    },
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -3353,17 +3186,11 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "delivery.loud": 1.5,
-       "mood.arousal": 2
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "delivery.loud": 1.5,
+     "mood.arousal": 2
+    },
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -3404,17 +3231,11 @@
     "seed": 7,
     "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou.",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 40,
-      "controls": {
-       "disfluency.disfluent": 8,
-       "emotions.confused": 2
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "disfluency.disfluent": 8,
+     "emotions.confused": 2
+    },
+    "max_tokens": 142
    },
    "segments": [
     {
@@ -3457,7 +3278,6 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "controls_cfg_scale": 1.5,
     "text": "Nu pot să cred că ai făcut asta din nou! Ha-ha-ha!",
     "control_spans": [
      {
@@ -3477,7 +3297,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 121
    },
    "segments": [
     {
@@ -3528,7 +3350,6 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "controls_cfg_scale": 1.5,
     "text": "Of… Nu pot să cred că ai făcut asta din nou.",
     "control_spans": [
      {
@@ -3548,7 +3369,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 159
    },
    "segments": [
     {
@@ -3678,7 +3501,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 311
    },
    "segments": [
     {
@@ -3797,7 +3622,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 127
    },
    "chunks": [
     {
@@ -3808,18 +3635,13 @@
       "speaker_mode": "embedding",
       "seed": 7,
       "text": "Serios?",
-      "control_spans": [
-       {
-        "start": 0,
-        "end": 7,
-        "controls": {
-         "expressive.expressive": 4,
-         "delivery.conversational": 3,
-         "delivery.tempo": -0.5
-        }
-       }
-      ],
-      "control_span_follow": "reading"
+      "controls": {
+       "expressive.expressive": 4,
+       "delivery.conversational": 3,
+       "delivery.tempo": -0.5
+      },
+      "laci": true,
+      "max_tokens": 46
      },
      "gapMs": 500
     },
@@ -3850,7 +3672,9 @@
         }
        }
       ],
-      "control_span_follow": "reading"
+      "control_span_follow": "reading",
+      "laci": true,
+      "max_tokens": 108
      },
      "gapMs": 0
     }
@@ -3911,7 +3735,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Nu pot să cred că ai făcut asta din nou."
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -3952,7 +3778,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Mâine plecăm la bunici cu trenul de dimineață."
+    "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+    "laci": true,
+    "max_tokens": 114
    },
    "segments": [
     {
@@ -3993,7 +3821,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Am deschis ușa și am văzut cutia de pe masă."
+    "text": "Am deschis ușa și am văzut cutia de pe masă.",
+    "laci": true,
+    "max_tokens": 110
    },
    "segments": [
     {
@@ -4034,7 +3864,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Ai venit exact la timp."
+    "text": "Ai venit exact la timp.",
+    "laci": true,
+    "max_tokens": 69
    },
    "segments": [
     {
@@ -4075,7 +3907,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Nu pot să cred că ai făcut asta din nou."
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -4116,7 +3950,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Nu pot să cred că ai făcut asta din nou."
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "laci": true,
+    "max_tokens": 102
    },
    "segments": [
     {
@@ -4157,7 +3993,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Mâine plecăm la bunici cu trenul de dimineață."
+    "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+    "laci": true,
+    "max_tokens": 114
    },
    "segments": [
     {
@@ -4198,7 +4036,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Mâine plecăm la bunici cu trenul de dimineață."
+    "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+    "laci": true,
+    "max_tokens": 114
    },
    "segments": [
     {
@@ -4239,7 +4079,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Am deschis ușa și am văzut cutia de pe masă."
+    "text": "Am deschis ușa și am văzut cutia de pe masă.",
+    "laci": true,
+    "max_tokens": 110
    },
    "segments": [
     {
@@ -4280,7 +4122,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Am deschis ușa și am văzut cutia de pe masă."
+    "text": "Am deschis ușa și am văzut cutia de pe masă.",
+    "laci": true,
+    "max_tokens": 110
    },
    "segments": [
     {
@@ -4321,7 +4165,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Ai venit exact la timp."
+    "text": "Ai venit exact la timp.",
+    "laci": true,
+    "max_tokens": 69
    },
    "segments": [
     {
@@ -4362,7 +4208,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Ai venit exact la timp."
+    "text": "Ai venit exact la timp.",
+    "laci": true,
+    "max_tokens": 69
    },
    "segments": [
     {
@@ -4403,7 +4251,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Bunicule, ai văzut unde mi-am lăsat ghiozdanul?"
+    "text": "Bunicule, ai văzut unde mi-am lăsat ghiozdanul?",
+    "laci": true,
+    "max_tokens": 116
    },
    "segments": [
     {
@@ -4453,7 +4303,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 8,
-    "text": "L-am pus pe scaun, lângă ușă. Ca de obicei."
+    "text": "L-am pus pe scaun, lângă ușă. Ca de obicei.",
+    "laci": true,
+    "max_tokens": 108
    },
    "segments": [
     {
@@ -4529,7 +4381,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 86
    },
    "segments": [
     {
@@ -4586,7 +4440,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 10,
-    "text": "Cu plăcere. Dar data viitoare caută-l singură."
+    "text": "Cu plăcere. Dar data viitoare caută-l singură.",
+    "laci": true,
+    "max_tokens": 114
    },
    "segments": [
     {
@@ -4654,7 +4510,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 75
    },
    "segments": [
     {
@@ -4701,17 +4559,12 @@
     "speaker_mode": "embedding",
     "seed": 7,
     "text": "Bunicule, ai mâncat toată plăcinta?!",
-    "control_spans": [
-     {
-      "start": 0,
-      "end": 36,
-      "controls": {
-       "emotions.surprised": 3,
-       "expressive.expressive": 6
-      }
-     }
-    ],
-    "control_span_follow": "reading"
+    "controls": {
+     "emotions.surprised": 3,
+     "expressive.expressive": 6
+    },
+    "laci": true,
+    "max_tokens": 94
    },
    "segments": [
     {
@@ -4782,7 +4635,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 113
    },
    "chunks": [
     {
@@ -4793,18 +4648,13 @@
       "speaker_mode": "embedding",
       "seed": 8,
       "text": "Eu?",
-      "control_spans": [
-       {
-        "start": 0,
-        "end": 3,
-        "controls": {
-         "expressive.expressive": 4,
-         "delivery.conversational": 3,
-         "delivery.tempo": -0.5
-        }
-       }
-      ],
-      "control_span_follow": "reading"
+      "controls": {
+       "expressive.expressive": 4,
+       "delivery.conversational": 3,
+       "delivery.tempo": -0.5
+      },
+      "laci": true,
+      "max_tokens": 36
      },
      "gapMs": 400
     },
@@ -4816,18 +4666,13 @@
       "speaker_mode": "embedding",
       "seed": 8,
       "text": "Nici nu știam că avem plăcintă.",
-      "control_spans": [
-       {
-        "start": 0,
-        "end": 31,
-        "controls": {
-         "expressive.expressive": 4,
-         "delivery.conversational": 3,
-         "delivery.tempo": -0.5
-        }
-       }
-      ],
-      "control_span_follow": "reading"
+      "controls": {
+       "expressive.expressive": 4,
+       "delivery.conversational": 3,
+       "delivery.tempo": -0.5
+      },
+      "laci": true,
+      "max_tokens": 103
      },
      "gapMs": 0
     }
@@ -4907,7 +4752,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 170
    },
    "segments": [
     {
@@ -4997,7 +4844,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 158
    },
    "chunks": [
     {
@@ -5026,7 +4875,9 @@
         }
        }
       ],
-      "control_span_follow": "reading"
+      "control_span_follow": "reading",
+      "laci": true,
+      "max_tokens": 88
      },
      "gapMs": 300
     },
@@ -5038,16 +4889,11 @@
       "speaker_mode": "embedding",
       "seed": 10,
       "text": "Dar a mai rămas o bucată în cămară.",
-      "control_spans": [
-       {
-        "start": 0,
-        "end": 35,
-        "controls": {
-         "delivery.whisper": 1.5
-        }
-       }
-      ],
-      "control_span_follow": "reading"
+      "controls": {
+       "delivery.whisper": 1.5
+      },
+      "laci": true,
+      "max_tokens": 92
      },
      "gapMs": 0
     }
@@ -5134,7 +4980,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 102
    },
    "chunks": [
     {
@@ -5145,17 +4993,12 @@
       "speaker_mode": "embedding",
       "seed": 11,
       "text": "Păi...",
-      "control_spans": [
-       {
-        "start": 0,
-        "end": 6,
-        "controls": {
-         "disfluency.disfluent": 8,
-         "emotions.confused": 2
-        }
-       }
-      ],
-      "control_span_follow": "reading"
+      "controls": {
+       "disfluency.disfluent": 8,
+       "emotions.confused": 2
+      },
+      "laci": true,
+      "max_tokens": 50
      },
      "gapMs": 300
     },
@@ -5167,17 +5010,12 @@
       "speaker_mode": "embedding",
       "seed": 11,
       "text": "atunci o împărțim!",
-      "control_spans": [
-       {
-        "start": 0,
-        "end": 18,
-        "controls": {
-         "emotions.happy": 3,
-         "expressive.expressive": 4
-        }
-       }
-      ],
-      "control_span_follow": "reading"
+      "controls": {
+       "emotions.happy": 3,
+       "expressive.expressive": 4
+      },
+      "laci": true,
+      "max_tokens": 59
      },
      "gapMs": 0
     }
@@ -5242,7 +5080,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 73
    },
    "segments": [
     {
@@ -5297,7 +5137,9 @@
       }
      }
     ],
-    "control_span_follow": "reading"
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 73
    },
    "segments": [
     {
@@ -5338,7 +5180,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Eu am spus mâine, nu azi."
+    "text": "Eu am spus mâine, nu azi.",
+    "laci": true,
+    "max_tokens": 73
    },
    "segments": [
     {
@@ -5418,7 +5262,9 @@
     "format": "wav",
     "speaker_mode": "embedding",
     "seed": 7,
-    "text": "Unu. Doi. Trei. Patru."
+    "text": "Unu. Doi. Trei. Patru.",
+    "laci": true,
+    "max_tokens": 67
    },
    "chunks": [
     {
@@ -5428,7 +5274,9 @@
       "format": "wav",
       "speaker_mode": "embedding",
       "seed": 7,
-      "text": "Unu."
+      "text": "Unu.",
+      "laci": true,
+      "max_tokens": 32
      },
      "gapMs": 500
     },
@@ -5439,7 +5287,9 @@
       "format": "wav",
       "speaker_mode": "embedding",
       "seed": 7,
-      "text": "Doi."
+      "text": "Doi.",
+      "laci": true,
+      "max_tokens": 32
      },
      "gapMs": 1000
     },
@@ -5450,7 +5300,9 @@
       "format": "wav",
       "speaker_mode": "embedding",
       "seed": 7,
-      "text": "Trei."
+      "text": "Trei.",
+      "laci": true,
+      "max_tokens": 34
      },
      "gapMs": 2000
     },
@@ -5461,7 +5313,9 @@
       "format": "wav",
       "speaker_mode": "embedding",
       "seed": 7,
-      "text": "Patru."
+      "text": "Patru.",
+      "laci": true,
+      "max_tokens": 36
      },
      "gapMs": 0
     }
