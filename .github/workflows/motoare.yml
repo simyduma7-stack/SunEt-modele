@@ -1,0 +1,47 @@
+name: Experiment 02 — motoare vocale alternative (doar pentru teste)
+
+on:
+  push:
+    paths: ['motoare-in/**', 'motoare/**', '.github/workflows/motoare.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: motoare, cancel-in-progress: false }
+
+env:
+  Z3_COMMIT: 77a3bafdeb2eb2b99d1c15d2bf3339b6062bfc74
+
+jobs:
+  zonos3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sursa ZONOS3-Mini (MIT) la un commit fix
+        run: |
+          git init z3 && cd z3 && git remote add origin https://github.com/Zyphra/ZONOS3-Mini
+          GIT_LFS_SKIP_SMUDGE=1 git fetch -q --depth 1 origin $Z3_COMMIT && git checkout -q FETCH_HEAD
+          git submodule update --init --depth 1 servers/ggml/ggml third_party/zyphra-textnorm
+      - uses: actions/cache@v4
+        with: { path: z3/servers/ggml/build, key: z3build-${{ env.Z3_COMMIT }}-v1 }
+      - name: Compilare CPU (fără GPU)
+        run: |
+          sudo apt-get -qq install -y ffmpeg cmake >/dev/null
+          cd z3/servers/ggml && cmake -B build -DCMAKE_BUILD_TYPE=Release >/dev/null && cmake --build build -j4 2>&1 | tail -5
+          ls -la build | grep -E "zonos3|cli" || true
+      - uses: actions/cache@v4
+        with: { path: gguf, key: z3gguf-${{ env.Z3_COMMIT }}-v1 }
+      - name: Modelele (Apache-2.0)
+        run: |
+          pip install -q "huggingface_hub[cli]"
+          [ -f gguf/gguf/backbone-ptq.gguf ] || hf download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/spk-encoder.gguf gguf/steer.gguf --local-dir gguf
+          ls -la gguf/gguf; du -sh gguf/gguf
+      - name: Generare + măsurare timp/memorie
+        run: python motoare/zonos3/run.py z3/servers/ggml/build gguf/gguf motoare-in/jobs_zonos3.json motoare-in/refs motoare-out/zonos3
+      - name: Publică rezultatele
+        if: always()
+        run: |
+          git config user.name "motoare-bot"; git config user.email "motoare-bot@users.noreply.github.com"
+          git add motoare-out && git commit -qm "Experiment 02: ZONOS3-Mini" && git pull -q --rebase && git push -q || echo "nimic nou"
