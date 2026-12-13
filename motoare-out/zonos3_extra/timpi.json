@@ -1,0 +1,80 @@
+{
+ "engine": "zonos3-mini",
+ "cpu": 4,
+ "jobs": [
+  {
+   "lot": "2b_emotie_schimbata_pe_bucati",
+   "id": "maia",
+   "session": 1,
+   "ok": true,
+   "gen_s": 20.92,
+   "audio_s": 10.94,
+   "rtf": 1.91,
+   "seed": "7",
+   "span_follow": null,
+   "chunks": 6
+  },
+  {
+   "lot": "2b_emotie_schimbata_pe_bucati",
+   "id": "bunicul",
+   "session": 1,
+   "ok": true,
+   "gen_s": 17.78,
+   "audio_s": 11.39,
+   "rtf": 1.56,
+   "seed": "7",
+   "span_follow": null,
+   "chunks": 6
+  },
+  {
+   "lot": "9_pauze",
+   "id": "maia/pauze_in_fraza",
+   "session": 1,
+   "ok": true,
+   "gen_s": 8.12,
+   "audio_s": 6.37,
+   "rtf": 1.28,
+   "seed": "7",
+   "span_follow": null,
+   "chunks": 3
+  },
+  {
+   "lot": "9_pauze",
+   "id": "maia/pauze_doar_punctuatie",
+   "session": 1,
+   "ok": true,
+   "gen_s": 4.0,
+   "audio_s": 3.33,
+   "rtf": 1.2,
+   "seed": "7",
+   "span_follow": "reading",
+   "chunks": 1
+  },
+  {
+   "lot": "4b_dialog_comic_pe_bucati",
+   "id": "L04_bunicul",
+   "session": 1,
+   "ok": true,
+   "gen_s": 9.29,
+   "audio_s": 5.57,
+   "rtf": 1.67,
+   "seed": "10",
+   "span_follow": null,
+   "chunks": 3
+  }
+ ],
+ "sessions": [
+  {
+   "session": 1,
+   "load_s": 5.0,
+   "rss_after_load_mb": 1983,
+   "peak_rss_mb": 2207
+  },
+  {
+   "session": 2,
+   "load_s": 7.0,
+   "rss_after_load_mb": 2171,
+   "peak_rss_mb": 2171
+  }
+ ]
+}

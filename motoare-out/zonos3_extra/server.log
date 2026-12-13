@@ -1,0 +1,103 @@
+zonos3-server: using zac-keep2.gguf found next to model: gguf/gguf/zac-keep2.gguf
+zonos3: CPU_REPACK weights: 30 tensors, 405.0 MiB
+repack: repack tensor blk.1.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.1.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.1.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_down_exps.weight with q4_0_8x8
+zonos3: backend = CPU | Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz; loaded 190 tensors, 0.58 GiB
+zonos3-server: steering studio_mect60k_x10: 65 directions, hidden sources [15, 19] (gguf/gguf/steer.gguf)
+zac: loaded 225 mossdual_istft tensors on CPU (10 MOSS layers, head keep2_plain)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 2.64s (RTF 1.720)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 2.65s (RTF 1.730)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 3.30s (RTF 2.149)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 3.39s (RTF 2.208)
+zonos3-server: backbone warmup (4 ladder widths) in 3208 ms
+zonos3-server: backbone=gguf/gguf/backbone-ptq.gguf decoders=[keep2_plain=gguf/gguf/zac-keep2.gguf] spk-encoder=gguf/gguf/spk-encoder.gguf reference-encoder=(none) teacher=(none) steer=gguf/gguf/steer.gguf backend=CPU batch=8 zac-threads=4 python-src=/home/runner/work/SunEt-modele/SunEt-modele/z3/model/src
+zonos3-server: listening on http://127.0.0.1:1919  (studio: /home/runner/work/SunEt-modele/SunEt-modele/z3/studio/dist)
+LACI: end=eos attempts=0 rows=36 (generated 47)
+LACI: end=eos attempts=0 rows=11 (generated 22)
+LACI: end=eos attempts=0 rows=39 (generated 50)
+LACI: end=eos attempts=0 rows=41 (generated 52)
+LACI: end=eos attempts=0 rows=34 (generated 41)
+LACI: end=eos attempts=0 rows=31 (generated 42)
+LACI: end=eos attempts=0 rows=45 (generated 56)
+LACI: end=eos attempts=0 rows=23 (generated 34)
+LACI: end=eos attempts=0 rows=50 (generated 61)
+LACI: end=eos attempts=0 rows=41 (generated 52)
+LACI: end=max_tokens attempts=0 rows=41 (generated 41)
+LACI: end=eos attempts=0 rows=34 (generated 45)
+LACI: end=text_done attempts=0 rows=33 (generated 46)
+LACI: end=eos attempts=0 rows=26 (generated 37)
+LACI: end=eos attempts=0 rows=37 (generated 45)
+LACI: end=eos attempts=0 rows=50 (generated 61)
+LACI: end=eos attempts=0 rows=39 (generated 41)
+LACI: end=eos attempts=0 rows=25 (generated 36)
+LACI: end=eos attempts=0 rows=54 (generated 65)
+zonos3-server: using zac-keep2.gguf found next to model: gguf/gguf/zac-keep2.gguf
+zonos3: CPU_REPACK weights: 30 tensors, 405.0 MiB
+repack: repack tensor blk.1.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.1.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.1.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_down_exps.weight with q4_0_8x8
+zonos3: backend = CPU | Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz; loaded 190 tensors, 0.58 GiB
+zonos3-server: steering studio_mect60k_x10: 65 directions, hidden sources [15, 19] (gguf/gguf/steer.gguf)
+zac: loaded 225 mossdual_istft tensors on CPU (10 MOSS layers, head keep2_plain)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 2.62s (RTF 1.707)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 2.71s (RTF 1.767)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 2.75s (RTF 1.794)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 2.87s (RTF 1.869)
+zonos3-server: backbone warmup (4 ladder widths) in 4612 ms
+zonos3-server: backbone=gguf/gguf/backbone-ptq.gguf decoders=[keep2_plain=gguf/gguf/zac-keep2.gguf] spk-encoder=gguf/gguf/spk-encoder.gguf reference-encoder=(none) teacher=(none) steer=gguf/gguf/steer.gguf backend=CPU batch=8 zac-threads=4 python-src=/home/runner/work/SunEt-modele/SunEt-modele/z3/model/src
+zonos3-server: listening on http://127.0.0.1:1919  (studio: /home/runner/work/SunEt-modele/SunEt-modele/z3/studio/dist)
