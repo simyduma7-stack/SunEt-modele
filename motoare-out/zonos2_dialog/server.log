@@ -1,0 +1,43 @@
+zonos2: backend = CPU | AMD EPYC 9V45 96-Core Processor
+zonos2: loaded 563 tensors, 6.32 GiB
+zonos2-server: emotion directions=z2/emotion_directions space=proj names=4 axes=2 calibrated=yes
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+spk: loaded 78 tensors (enc_dim=2048, block0_k=5, res_dils=2,3,4)
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+zonos2-server: backbone=g2/zonos2-q6_k.gguf dac=g2/dac.gguf spk=g2/spk-encoder.gguf backend=CPU batch=8 dac-threads=4
+zonos2-server: listening on http://127.0.0.1:1919  (UI: web/tts_ui.html)
+dac: H=32 eos=-1 -> 16384 samples = 0.37s, rms=0.2459 peak=0.7072
+dac: H=32 eos=-1 -> 16384 samples = 0.37s, rms=0.2459 peak=0.7072
+dac: H=32 eos=-1 -> 16384 samples = 0.37s, rms=0.2459 peak=0.7072
+dac: H=32 eos=-1 -> 16384 samples = 0.37s, rms=0.2459 peak=0.7072
+zonos2-server: backbone warmup (4 ladder widths) in 2827 ms
+dac: H=348 eos=338 -> 173056 samples = 3.92s, rms=0.0740 peak=0.4008
+dac: H=226 eos=216 -> 110592 samples = 2.51s, rms=0.0774 peak=0.3773
+dac: H=365 eos=355 -> 181760 samples = 4.12s, rms=0.0896 peak=0.5066
+dac: H=257 eos=247 -> 126464 samples = 2.87s, rms=0.0957 peak=0.5793
+dac: H=160 eos=150 -> 76800 samples = 1.74s, rms=0.1510 peak=0.9894
+dac: H=280 eos=-1 -> 143360 samples = 3.25s, rms=0.1158 peak=0.9931
+dac: H=233 eos=223 -> 114176 samples = 2.59s, rms=0.0656 peak=0.3471
+dac: H=207 eos=197 -> 100864 samples = 2.29s, rms=0.1563 peak=0.7273
+dac: H=269 eos=259 -> 132608 samples = 3.01s, rms=0.1134 peak=0.7953
+dac: H=430 eos=420 -> 215040 samples = 4.88s, rms=0.0489 peak=0.3012
+dac: H=50 eos=40 -> 20480 samples = 0.46s, rms=0.0028 peak=0.0157
+dac: H=96 eos=86 -> 44032 samples = 1.00s, rms=0.1948 peak=0.8994
+dac: H=407 eos=397 -> 203264 samples = 4.61s, rms=0.1236 peak=0.7017
+dac: H=351 eos=341 -> 174592 samples = 3.96s, rms=0.0584 peak=0.6374
+dac: H=126 eos=116 -> 59392 samples = 1.35s, rms=0.1702 peak=0.9850
+dac: H=148 eos=138 -> 70656 samples = 1.60s, rms=0.1019 peak=0.5009
+zonos2: backend = CPU | AMD EPYC 9V45 96-Core Processor
+zonos2: loaded 563 tensors, 6.32 GiB
+zonos2-server: emotion directions=z2/emotion_directions space=proj names=4 axes=2 calibrated=yes
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+spk: loaded 78 tensors (enc_dim=2048, block0_k=5, res_dils=2,3,4)
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+zonos2-server: backbone=g2/zonos2-q6_k.gguf dac=g2/dac.gguf spk=g2/spk-encoder.gguf backend=CPU batch=8 dac-threads=4
+zonos2-server: listening on http://127.0.0.1:1919  (UI: web/tts_ui.html)

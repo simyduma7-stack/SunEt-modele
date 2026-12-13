@@ -1,0 +1,140 @@
+{
+ "engine": "zonos2",
+ "cpu": 4,
+ "jobs": [
+  {
+   "lot": "D_dialog_comic",
+   "id": "L01_maia",
+   "session": 1,
+   "ok": true,
+   "gen_s": 28.27,
+   "audio_s": 3.92,
+   "rtf": 7.2,
+   "seed": "7",
+   "span_follow": null,
+   "chunks": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L02_bunicul",
+   "session": 1,
+   "ok": true,
+   "gen_s": 39.42,
+   "audio_s": 6.57,
+   "rtf": 6.0,
+   "seed": "8",
+   "span_follow": null,
+   "chunks": 2
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L03_maia",
+   "session": 1,
+   "ok": true,
+   "gen_s": 29.9,
+   "audio_s": 4.53,
+   "rtf": 6.6,
+   "seed": "9",
+   "span_follow": null,
+   "chunks": 2
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L04_bunicul",
+   "session": 1,
+   "ok": true,
+   "gen_s": 36.67,
+   "audio_s": 5.46,
+   "rtf": 6.71,
+   "seed": "10",
+   "span_follow": null,
+   "chunks": 2
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L05_maia",
+   "session": 1,
+   "ok": true,
+   "gen_s": 13.9,
+   "audio_s": 2.29,
+   "rtf": 6.08,
+   "seed": "11",
+   "span_follow": null,
+   "chunks": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L06_bunicul",
+   "session": 1,
+   "ok": true,
+   "gen_s": 19.48,
+   "audio_s": 3.01,
+   "rtf": 6.48,
+   "seed": "12",
+   "span_follow": null,
+   "chunks": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L07_maia",
+   "session": 1,
+   "ok": true,
+   "gen_s": 30.7,
+   "audio_s": 4.88,
+   "rtf": 6.3,
+   "seed": "13",
+   "span_follow": null,
+   "chunks": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L08_bunicul",
+   "session": 1,
+   "ok": true,
+   "gen_s": 39.43,
+   "audio_s": 6.16,
+   "rtf": 6.4,
+   "seed": "14",
+   "span_follow": null,
+   "chunks": 3
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L09_maia",
+   "session": 1,
+   "ok": true,
+   "gen_s": 24.87,
+   "audio_s": 3.96,
+   "rtf": 6.28,
+   "seed": "15",
+   "span_follow": null,
+   "chunks": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L10_bunicul",
+   "session": 1,
+   "ok": true,
+   "gen_s": 20.14,
+   "audio_s": 2.77,
+   "rtf": 7.28,
+   "seed": "16",
+   "span_follow": null,
+   "chunks": 2
+  }
+ ],
+ "sessions": [
+  {
+   "session": 1,
+   "load_s": 4.0,
+   "rss_after_load_mb": 8791,
+   "peak_rss_mb": 9998
+  },
+  {
+   "session": 2,
+   "load_s": 9.0,
+   "rss_after_load_mb": 8545,
+   "peak_rss_mb": 8545
+  }
+ ]
+}
