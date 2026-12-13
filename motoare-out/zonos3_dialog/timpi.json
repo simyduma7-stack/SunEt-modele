@@ -1,0 +1,140 @@
+{
+ "engine": "zonos3-mini",
+ "cpu": 4,
+ "jobs": [
+  {
+   "lot": "D_dialog_comic",
+   "id": "L01_maia",
+   "session": 1,
+   "ok": true,
+   "gen_s": 4.15,
+   "audio_s": 4.67,
+   "rtf": 0.89,
+   "seed": "7",
+   "span_follow": "rate",
+   "chunks": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L02_bunicul",
+   "session": 1,
+   "ok": true,
+   "gen_s": 9.32,
+   "audio_s": 7.6,
+   "rtf": 1.23,
+   "seed": "8",
+   "span_follow": "rate",
+   "chunks": 2
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L03_maia",
+   "session": 1,
+   "ok": true,
+   "gen_s": 3.42,
+   "audio_s": 5.28,
+   "rtf": 0.65,
+   "seed": "9",
+   "span_follow": null,
+   "chunks": 2
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L04_bunicul",
+   "session": 1,
+   "ok": true,
+   "gen_s": 2.54,
+   "audio_s": 3.41,
+   "rtf": 0.74,
+   "seed": "10",
+   "span_follow": null,
+   "chunks": 2
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L05_maia",
+   "session": 1,
+   "ok": true,
+   "gen_s": 2.21,
+   "audio_s": 3.93,
+   "rtf": 0.56,
+   "seed": "11",
+   "span_follow": "rate",
+   "chunks": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L06_bunicul",
+   "session": 1,
+   "ok": true,
+   "gen_s": 2.66,
+   "audio_s": 4.73,
+   "rtf": 0.56,
+   "seed": "12",
+   "span_follow": "rate",
+   "chunks": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L07_maia",
+   "session": 1,
+   "ok": true,
+   "gen_s": 2.34,
+   "audio_s": 4.0,
+   "rtf": 0.59,
+   "seed": "13",
+   "span_follow": "rate",
+   "chunks": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L08_bunicul",
+   "session": 1,
+   "ok": true,
+   "gen_s": 6.18,
+   "audio_s": 8.83,
+   "rtf": 0.7,
+   "seed": "14",
+   "span_follow": null,
+   "chunks": 3
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L09_maia",
+   "session": 1,
+   "ok": true,
+   "gen_s": 3.18,
+   "audio_s": 5.73,
+   "rtf": 0.55,
+   "seed": "15",
+   "span_follow": null,
+   "chunks": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L10_bunicul",
+   "session": 1,
+   "ok": true,
+   "gen_s": 3.1,
+   "audio_s": 4.62,
+   "rtf": 0.67,
+   "seed": "16",
+   "span_follow": null,
+   "chunks": 2
+  }
+ ],
+ "sessions": [
+  {
+   "session": 1,
+   "load_s": 4.0,
+   "rss_after_load_mb": 2172,
+   "peak_rss_mb": 2213
+  },
+  {
+   "session": 2,
+   "load_s": 4.0,
+   "rss_after_load_mb": 2172,
+   "peak_rss_mb": 2172
+  }
+ ]
+}
