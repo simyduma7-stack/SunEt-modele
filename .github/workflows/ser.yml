@@ -1,0 +1,26 @@
+name: Evaluare emoții (emotion2vec+, doar pentru teste)
+
+on:
+  push:
+    paths: ['ser-in/**', 'tools/ser/**', '.github/workflows/ser.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: ser, cancel-in-progress: false }
+
+jobs:
+  ser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q funasr modelscope huggingface_hub "numpy<2" soundfile
+      - run: python tools/ser/ser.py
+      - name: Publică rezultatele
+        run: |
+          git config user.name "ser-bot"; git config user.email "ser-bot@users.noreply.github.com"
+          git add ser-out && git commit -m "Rezultate emoții" && git pull --rebase && git push || echo "nimic nou"
