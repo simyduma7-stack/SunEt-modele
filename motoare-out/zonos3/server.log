@@ -1,0 +1,167 @@
+zonos3-server: using zac-keep2.gguf found next to model: gguf/gguf/zac-keep2.gguf
+zonos3: CPU_REPACK weights: 30 tensors, 405.0 MiB
+repack: repack tensor blk.1.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.1.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.1.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_down_exps.weight with q4_0_8x8
+zonos3: backend = CPU | AMD EPYC 7763 64-Core Processor; loaded 190 tensors, 0.58 GiB
+zonos3-server: steering studio_mect60k_x10: 65 directions, hidden sources [15, 19] (gguf/gguf/steer.gguf)
+zac: loaded 225 mossdual_istft tensors on CPU (10 MOSS layers, head keep2_plain)
+zonos3-server: backbone warmup (4 ladder widths) in 1920 ms
+zonos3-server: backbone=gguf/gguf/backbone-ptq.gguf decoders=[keep2_plain=gguf/gguf/zac-keep2.gguf] spk-encoder=gguf/gguf/spk-encoder.gguf reference-encoder=(none) teacher=(none) steer=gguf/gguf/steer.gguf backend=CPU batch=8 zac-threads=4 python-src=/home/runner/work/SunEt-modele/SunEt-modele/z3/model/src
+zonos3-server: listening on http://127.0.0.1:1919  (studio: /home/runner/work/SunEt-modele/SunEt-modele/z3/studio/dist)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 2.22s (RTF 1.450)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 3.30s (RTF 2.150)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 3.34s (RTF 2.177)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 3.44s (RTF 2.246)
+LACI: end=eos attempts=0 rows=50 (generated 61)
+LACI: end=eos attempts=0 rows=45 (generated 56)
+LACI: end=eos attempts=0 rows=55 (generated 66)
+LACI: end=eos attempts=0 rows=45 (generated 56)
+LACI: end=eos attempts=0 rows=41 (generated 52)
+LACI: end=eos attempts=0 rows=57 (generated 68)
+LACI: end=eos attempts=0 rows=67 (generated 78)
+LACI: end=eos attempts=0 rows=73 (generated 84)
+LACI: end=eos attempts=0 rows=45 (generated 56)
+LACI: end=eos attempts=0 rows=41 (generated 52)
+LACI: end=eos attempts=0 rows=95 (generated 106)
+LACI: end=eos attempts=0 rows=61 (generated 72)
+LACI: end=eos attempts=0 rows=59 (generated 70)
+LACI: end=eos attempts=0 rows=50 (generated 61)
+LACI: end=eos attempts=0 rows=61 (generated 72)
+LACI: end=eos attempts=0 rows=59 (generated 70)
+LACI: end=eos attempts=0 rows=170 (generated 181)
+LACI: end=eos attempts=0 rows=31 (generated 42)
+LACI: end=eos attempts=0 rows=62 (generated 73)
+LACI: end=eos attempts=0 rows=50 (generated 61)
+LACI: end=eos attempts=0 rows=54 (generated 65)
+LACI: end=eos attempts=0 rows=57 (generated 68)
+LACI: end=eos attempts=0 rows=37 (generated 48)
+LACI: end=eos attempts=0 rows=50 (generated 61)
+LACI: end=eos attempts=0 rows=54 (generated 65)
+LACI: end=eos attempts=0 rows=57 (generated 68)
+LACI: end=eos attempts=0 rows=37 (generated 48)
+LACI: end=eos attempts=0 rows=43 (generated 54)
+LACI: end=eos attempts=0 rows=56 (generated 67)
+LACI: end=eos attempts=0 rows=88 (generated 99)
+LACI: end=eos attempts=0 rows=50 (generated 61)
+LACI: end=eos attempts=0 rows=41 (generated 52)
+LACI: end=eos attempts=0 rows=50 (generated 61)
+LACI: end=eos attempts=0 rows=64 (generated 75)
+LACI: end=eos attempts=0 rows=67 (generated 78)
+LACI: end=eos attempts=0 rows=41 (generated 52)
+LACI: end=eos attempts=0 rows=45 (generated 56)
+LACI: end=eos attempts=0 rows=118 (generated 129)
+LACI: end=eos attempts=0 rows=66 (generated 77)
+LACI: end=eos attempts=0 rows=79 (generated 90)
+LACI: end=eos attempts=0 rows=43 (generated 54)
+LACI: end=eos attempts=0 rows=66 (generated 77)
+LACI: end=eos attempts=0 rows=79 (generated 90)
+LACI: end=eos attempts=0 rows=227 (generated 238)
+LACI: end=eos attempts=0 rows=29 (generated 40)
+LACI: end=eos attempts=0 rows=62 (generated 73)
+LACI: end=eos attempts=0 rows=43 (generated 54)
+LACI: end=eos attempts=0 rows=54 (generated 65)
+LACI: end=eos attempts=0 rows=66 (generated 77)
+LACI: end=eos attempts=0 rows=39 (generated 50)
+LACI: end=eos attempts=0 rows=43 (generated 54)
+LACI: end=eos attempts=0 rows=54 (generated 65)
+LACI: end=eos attempts=0 rows=66 (generated 77)
+LACI: end=eos attempts=0 rows=39 (generated 50)
+LACI: end=eos attempts=0 rows=55 (generated 66)
+LACI: hallucination (bin 1) at row 69, rolling back to row 3, retry 1/8
+LACI: end=eos attempts=1 rows=78 (generated 156)
+LACI: end=eos attempts=0 rows=57 (generated 68)
+LACI: end=eos attempts=0 rows=57 (generated 68)
+LACI: end=eos attempts=0 rows=43 (generated 54)
+LACI: end=eos attempts=0 rows=56 (generated 67)
+LACI: end=max_tokens attempts=0 rows=36 (generated 36)
+LACI: end=eos attempts=0 rows=40 (generated 51)
+LACI: end=eos attempts=0 rows=79 (generated 90)
+LACI: end=eos attempts=0 rows=64 (generated 75)
+LACI: end=eos attempts=0 rows=44 (generated 55)
+LACI: end=eos attempts=0 rows=31 (generated 42)
+LACI: end=text_done attempts=0 rows=44 (generated 57)
+LACI: end=eos attempts=0 rows=45 (generated 56)
+LACI: end=eos attempts=0 rows=53 (generated 64)
+LACI: end=eos attempts=0 rows=44 (generated 55)
+LACI: end=eos attempts=0 rows=23 (generated 32)
+LACI: end=max_tokens attempts=0 rows=32 (generated 32)
+LACI: end=eos attempts=0 rows=23 (generated 34)
+LACI: end=max_tokens attempts=0 rows=36 (generated 36)
+zonos3-server: using zac-keep2.gguf found next to model: gguf/gguf/zac-keep2.gguf
+zonos3: CPU_REPACK weights: 30 tensors, 405.0 MiB
+repack: repack tensor blk.1.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.1.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.1.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.2.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.3.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.4.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.5.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.6.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.7.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.8.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.9.ffn_down_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_gate_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_up_exps.weight with q4_0_8x8
+repack: repack tensor blk.10.ffn_down_exps.weight with q4_0_8x8
+zonos3: backend = CPU | AMD EPYC 7763 64-Core Processor; loaded 190 tensors, 0.58 GiB
+zonos3-server: steering studio_mect60k_x10: 65 directions, hidden sources [15, 19] (gguf/gguf/steer.gguf)
+zac: loaded 225 mossdual_istft tensors on CPU (10 MOSS layers, head keep2_plain)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 2.68s (RTF 1.745)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 3.04s (RTF 1.980)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 3.15s (RTF 2.058)
+zac: H=32 eos=-1 -> 23 frames, 67620 samples = 1.53s, rms=0.1048 peak=0.3230, decode 3.18s (RTF 2.077)
+zonos3-server: backbone warmup (4 ladder widths) in 3421 ms
+zonos3-server: backbone=gguf/gguf/backbone-ptq.gguf decoders=[keep2_plain=gguf/gguf/zac-keep2.gguf] spk-encoder=gguf/gguf/spk-encoder.gguf reference-encoder=(none) teacher=(none) steer=gguf/gguf/steer.gguf backend=CPU batch=8 zac-threads=4 python-src=/home/runner/work/SunEt-modele/SunEt-modele/z3/model/src
+zonos3-server: listening on http://127.0.0.1:1919  (studio: /home/runner/work/SunEt-modele/SunEt-modele/z3/studio/dist)
+LACI: end=eos attempts=0 rows=50 (generated 61)
+LACI: end=eos attempts=0 rows=54 (generated 65)
+LACI: end=eos attempts=0 rows=57 (generated 68)
+LACI: end=eos attempts=0 rows=37 (generated 48)
+LACI: end=eos attempts=0 rows=43 (generated 54)
+LACI: end=eos attempts=0 rows=54 (generated 65)
+LACI: end=eos attempts=0 rows=66 (generated 77)
+LACI: end=eos attempts=0 rows=39 (generated 50)
