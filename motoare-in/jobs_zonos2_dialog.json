@@ -1,0 +1,641 @@
+{
+ "format": "sunet.engine-jobs/1",
+ "engine": "zonos2",
+ "jobs": [
+  {
+   "lot": "D_dialog_comic",
+   "id": "L01_maia",
+   "character": "maia",
+   "text": "[vesel] Bunicule! Ți-am pregătit o surpriză pentru ziua ta!",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[vesel] Bunicule! Ți-am pregătit o surpriză pentru ziua ta!",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Bunicule!",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "Ți-am pregătit o surpriză pentru ziua ta!",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Bunicule! Ți-am pregătit o surpriză pentru ziua ta!",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "happy": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false,
+    "max_tokens": 705
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L02_bunicul",
+   "character": "bunicul",
+   "text": "[surprins] O surpriză? Pentru mine? [ezitant] Păi... nu e iar un tort cu ardei iute?",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[surprins] O surpriză? Pentru mine? [ezitant] Păi... nu e iar un tort cu ardei iute?",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "O surpriză?",
+      "state": "surpriza",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "Pentru mine?",
+      "state": "surpriza",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "Păi...",
+      "state": "ezitare",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "nu e iar un tort cu ardei iute?",
+      "state": "ezitare",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 8,
+    "text": "O surpriză? Pentru mine?",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "surprised": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false,
+    "max_tokens": 403
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 8,
+      "text": "O surpriză? Pentru mine?",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "surprised": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false,
+      "max_tokens": 403
+     },
+     "gapMs": 150
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 8,
+      "text": "Păi... nu e iar un tort cu ardei iute?",
+      "max_tokens": 559
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [
+    "starea „ezitare” nu există în ZONOS2; se citește neutru"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L03_maia",
+   "character": "maia",
+   "text": "[ironic] Nu, de data asta am pus doar puțin. [râde]",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[ironic] Nu, de data asta am pus doar puțin. [râde]",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu, de data asta am pus doar puțin.",
+      "state": "ironie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "event",
+      "event": "ras"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 9,
+    "text": "Nu, de data asta am pus doar puțin.",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_valence": -0.3,
+    "emotion_arousal": -0.2,
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false,
+    "max_tokens": 526
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 9,
+      "text": "Nu, de data asta am pus doar puțin.",
+      "emotion_enabled": true,
+      "emotion_sliders": {},
+      "emotion_valence": -0.3,
+      "emotion_arousal": -0.2,
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false,
+      "max_tokens": 526
+     },
+     "gapMs": 150
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 9,
+      "text": "Ha-ha-ha!",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "happy": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false,
+      "max_tokens": 235
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [
+    "starea „ironie” este aproximată prin valență/excitare",
+    "evenimentul „ras” este aproximat prin text rostit („Ha-ha-ha!”)"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L04_bunicul",
+   "character": "bunicul",
+   "text": "[speriat] Cât de puțin? [pauză 300 ms] Maia, de ce iese fum din cutie?!",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[speriat] Cât de puțin? [pauză 300 ms] Maia, de ce iese fum din cutie?!",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Cât de puțin?",
+      "state": "frica",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "pause",
+      "ms": 300
+     },
+     {
+      "type": "speech",
+      "text": "Maia, de ce iese fum din cutie?!",
+      "state": "frica",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 10,
+    "text": "Cât de puțin?",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_valence": -0.6,
+    "emotion_arousal": 0.8,
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false,
+    "max_tokens": 280
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 10,
+      "text": "Cât de puțin?",
+      "emotion_enabled": true,
+      "emotion_sliders": {},
+      "emotion_valence": -0.6,
+      "emotion_arousal": 0.8,
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false,
+      "max_tokens": 280
+     },
+     "gapMs": 300
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 10,
+      "text": "Maia, de ce iese fum din cutie?!",
+      "emotion_enabled": true,
+      "emotion_sliders": {},
+      "emotion_valence": -0.6,
+      "emotion_arousal": 0.8,
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false,
+      "max_tokens": 492
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [
+    "starea „frica” este aproximată prin valență/excitare"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L05_maia",
+   "character": "maia",
+   "text": "[șoptit] E un efect special. Nu-i spune bunicii.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[șoptit] E un efect special. Nu-i spune bunicii.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "E un efect special.",
+      "state": "soapta",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "Nu-i spune bunicii.",
+      "state": "soapta",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 11,
+    "text": "E un efect special. Nu-i spune bunicii.",
+    "max_tokens": 571
+   },
+   "warnings": [
+    "starea „soapta” nu există în ZONOS2; se citește neutru"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L06_bunicul",
+   "character": "bunicul",
+   "text": "[furios] Efect special?! Mi-a luat foc mustața!",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[furios] Efect special?! Mi-a luat foc mustața!",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Efect special?!",
+      "state": "furie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "Mi-a luat foc mustața!",
+      "state": "furie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 12,
+    "text": "Efect special?! Mi-a luat foc mustața!",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "angry": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false,
+    "max_tokens": 559
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L07_maia",
+   "character": "maia",
+   "text": "[trist] Of... voiam doar să fie o zi frumoasă.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[trist] Of... voiam doar să fie o zi frumoasă.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Of...",
+      "state": "tristete",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "voiam doar să fie o zi frumoasă.",
+      "state": "tristete",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 13,
+    "text": "Of... voiam doar să fie o zi frumoasă.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "sad": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false,
+    "max_tokens": 559
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L08_bunicul",
+   "character": "bunicul",
+   "text": "[oftează] Bine, bine. [vesel] Recunosc, a fost cea mai fierbinte aniversare din viața mea!",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[oftează] Bine, bine. [vesel] Recunosc, a fost cea mai fierbinte aniversare din viața mea!",
+    "segments": [
+     {
+      "type": "event",
+      "event": "oftat"
+     },
+     {
+      "type": "speech",
+      "text": "Bine, bine.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     },
+     {
+      "type": "speech",
+      "text": "Recunosc, a fost cea mai fierbinte aniversare din viața mea!",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 14,
+    "text": "Of…",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "sad": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false,
+    "max_tokens": 168
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 14,
+      "text": "Of…",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "sad": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false,
+      "max_tokens": 168
+     },
+     "gapMs": 150
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 14,
+      "text": "Bine, bine.",
+      "max_tokens": 258
+     },
+     "gapMs": 150
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 14,
+      "text": "Recunosc, a fost cea mai fierbinte aniversare din viața mea!",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "happy": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false,
+      "max_tokens": 805
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [
+    "evenimentul „oftat” este aproximat prin text rostit („Of…”)"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L09_maia",
+   "character": "maia",
+   "text": "[sarcastic] Deci data viitoare aduc și artificii?",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[sarcastic] Deci data viitoare aduc și artificii?",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Deci data viitoare aduc și artificii?",
+      "state": "sarcasm",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 15,
+    "text": "Deci data viitoare aduc și artificii?",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "angry": 0.3
+    },
+    "emotion_valence": -0.5,
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false,
+    "max_tokens": 548
+   },
+   "warnings": [
+    "starea „sarcasm” este aproximată prin valență/excitare"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "D_dialog_comic",
+   "id": "L10_bunicul",
+   "character": "bunicul",
+   "text": "[râde] [exclamativ] Nici să nu te gândești!",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[râde] [exclamativ] Nici să nu te gândești!",
+    "segments": [
+     {
+      "type": "event",
+      "event": "ras"
+     },
+     {
+      "type": "speech",
+      "text": "Nici să nu te gândești!",
+      "state": "exclamatie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 16,
+    "text": "Ha-ha-ha!",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "happy": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false,
+    "max_tokens": 235
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 16,
+      "text": "Ha-ha-ha!",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "happy": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false,
+      "max_tokens": 235
+     },
+     "gapMs": 150
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 16,
+      "text": "Nici să nu te gândești!",
+      "emotion_enabled": true,
+      "emotion_sliders": {},
+      "emotion_arousal": 1,
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false,
+      "max_tokens": 392
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [
+    "evenimentul „ras” este aproximat prin text rostit („Ha-ha-ha!”)"
+   ],
+   "session": 1
+  }
+ ]
+}

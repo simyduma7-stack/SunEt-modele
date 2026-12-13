@@ -77,7 +77,7 @@ jobs:
       - name: Generare + măsurare timp/memorie
         run: |
           export Z2_MODEL=$(find g2 -name "*q6_k*.gguf" | head -1) Z2_DAC=$(find g2 -name "*dac*.gguf" | head -1) Z2_SPK=$(find g2 -name "*spk*.gguf" | head -1) Z2_EMO=z2/emotion_directions
-          echo "$Z2_MODEL $Z2_DAC $Z2_SPK"; python motoare/zonos2/run.py z2/build g2 motoare-in/jobs_zonos2.json motoare-in/refs motoare-out/zonos2
+          echo "$Z2_MODEL $Z2_DAC $Z2_SPK"; python motoare/zonos2/run.py z2/build g2 motoare-in/jobs_zonos2${{ inputs.variant }}.json motoare-in/refs motoare-out/zonos2${{ inputs.variant }}
       - name: Publică rezultatele
         if: always()
         run: |
