@@ -71,7 +71,7 @@ jobs:
       - name: Modelul GGUF Q6_K + DAC + codorul de vorbitor
         run: |
           df -h . | tail -1; pip install -q "huggingface_hub[cli]" numpy soundfile
-          hf download Zyphra/ZONOS2-GGUF --include "*q6_k*" "*dac*" "*spk*" "*.json" "*.md" --local-dir g2 | tail -2
+          hf download Zyphra/ZONOS2-GGUF --include "*q6_k*" --include "*dac*" --include "*spk*" --local-dir g2 | tail -2
           find g2 -type f -printf "%s %p\n" | sort -n | tail -12
       - name: Generare + măsurare timp/memorie
         run: |
