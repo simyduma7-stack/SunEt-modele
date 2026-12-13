@@ -1,0 +1,5 @@
+failed to load model 
+error: zonos2-q6_k.gguf (or another quant) not found (tried: )
+hint: download it with
+  curl -L -o  https://huggingface.co/Zyphra/ZONOS2-GGUF/resolve/main/zonos2-q6_k.gguf (or another quant)
+or run the bundled start-zonos2 script, which fetches all models automatically.
