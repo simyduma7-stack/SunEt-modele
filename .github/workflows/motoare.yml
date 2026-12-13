@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       engine: { description: 'zonos3 | zonos2 | all', default: 'all' }
+      variant: { description: 'sufix lot (ex. _extra)', default: '' }
 
 permissions:
   contents: write
@@ -45,7 +46,7 @@ jobs:
           ls -la gguf/gguf; du -sh gguf/gguf
       - name: Generare + măsurare timp/memorie
         env: { LACI: "ro=z3/assets/laci_heads/zonos3_mini_heads_ro.json" }
-        run: pip install -q numpy soundfile && python motoare/zonos3/run.py z3/servers/ggml/build gguf/gguf motoare-in/jobs_zonos3.json motoare-in/refs motoare-out/zonos3
+        run: pip install -q numpy soundfile && python motoare/zonos3/run.py z3/servers/ggml/build gguf/gguf motoare-in/jobs_zonos3${{ inputs.variant }}.json motoare-in/refs motoare-out/zonos3${{ inputs.variant }}
       - name: Publică rezultatele
         if: always()
         run: |

@@ -1,0 +1,701 @@
+{
+ "format": "sunet.engine-jobs/1",
+ "engine": "zonos3",
+ "jobs": [
+  {
+   "lot": "2b_emotie_schimbata_pe_bucati",
+   "id": "maia",
+   "character": "maia",
+   "text": "[vesel] Am câștigat la loterie! [surprins] Stai... [trist] biletul e de anul trecut. [furios] Cine l-a pus în sertarul meu?! [râde] Bine, măcar am râs.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[vesel] Am câștigat la loterie! [surprins] Stai... [trist] biletul e de anul trecut. [furios] Cine l-a pus în sertarul meu?! [râde] Bine, măcar am râs.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Am câștigat la loterie!",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "Stai...",
+      "state": "surpriza",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "biletul e de anul trecut.",
+      "state": "tristete",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "Cine l-a pus în sertarul meu?!",
+      "state": "furie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "event",
+      "event": "ras"
+     },
+     {
+      "type": "speech",
+      "text": "Bine, măcar am râs.",
+      "state": "furie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "speaker_mode": "embedding",
+    "seed": 7,
+    "text": "Am câștigat la loterie!",
+    "controls": {
+     "emotions.happy": 3,
+     "expressive.expressive": 4
+    },
+    "laci": true,
+    "max_tokens": 69
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 7,
+      "text": "Am câștigat la loterie!",
+      "controls": {
+       "emotions.happy": 3,
+       "expressive.expressive": 4
+      },
+      "laci": true,
+      "max_tokens": 69
+     },
+     "gapMs": 150
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 7,
+      "text": "Stai...",
+      "controls": {
+       "emotions.surprised": 3,
+       "expressive.expressive": 6
+      },
+      "laci": true,
+      "max_tokens": 38
+     },
+     "gapMs": 150
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 7,
+      "text": "biletul e de anul trecut.",
+      "controls": {
+       "emotions.sad": 5,
+       "delivery.tempo": -0.5
+      },
+      "laci": true,
+      "max_tokens": 89
+     },
+     "gapMs": 150
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 7,
+      "text": "Cine l-a pus în sertarul meu?!",
+      "controls": {
+       "emotions.angry": 3,
+       "delivery.loud": 1
+      },
+      "laci": true,
+      "max_tokens": 82
+     },
+     "gapMs": 150
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 7,
+      "text": "Ha-ha-ha!",
+      "controls": {
+       "emotions.happy": 4,
+       "expressive.expressive": 6
+      },
+      "laci": true,
+      "max_tokens": 41
+     },
+     "gapMs": 150
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 7,
+      "text": "Bine, măcar am râs.",
+      "controls": {
+       "emotions.angry": 3,
+       "delivery.loud": 1
+      },
+      "laci": true,
+      "max_tokens": 61
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [
+    "evenimentul „ras” este aproximat prin text rostit („Ha-ha-ha!”); ZONOS3 nu are sunete nonverbale native"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "2b_emotie_schimbata_pe_bucati",
+   "id": "bunicul",
+   "character": "bunicul",
+   "text": "[vesel] Am câștigat la loterie! [surprins] Stai... [trist] biletul e de anul trecut. [furios] Cine l-a pus în sertarul meu?! [râde] Bine, măcar am râs.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[vesel] Am câștigat la loterie! [surprins] Stai... [trist] biletul e de anul trecut. [furios] Cine l-a pus în sertarul meu?! [râde] Bine, măcar am râs.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Am câștigat la loterie!",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "Stai...",
+      "state": "surpriza",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "biletul e de anul trecut.",
+      "state": "tristete",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "Cine l-a pus în sertarul meu?!",
+      "state": "furie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "event",
+      "event": "ras"
+     },
+     {
+      "type": "speech",
+      "text": "Bine, măcar am râs.",
+      "state": "furie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "speaker_mode": "embedding",
+    "seed": 7,
+    "text": "Am câștigat la loterie!",
+    "controls": {
+     "emotions.happy": 3,
+     "expressive.expressive": 4
+    },
+    "laci": true,
+    "max_tokens": 69
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 7,
+      "text": "Am câștigat la loterie!",
+      "controls": {
+       "emotions.happy": 3,
+       "expressive.expressive": 4
+      },
+      "laci": true,
+      "max_tokens": 69
+     },
+     "gapMs": 150
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 7,
+      "text": "Stai...",
+      "controls": {
+       "emotions.surprised": 3,
+       "expressive.expressive": 6
+      },
+      "laci": true,
+      "max_tokens": 38
+     },
+     "gapMs": 150
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 7,
+      "text": "biletul e de anul trecut.",
+      "controls": {
+       "emotions.sad": 5,
+       "delivery.tempo": -0.5
+      },
+      "laci": true,
+      "max_tokens": 89
+     },
+     "gapMs": 150
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 7,
+      "text": "Cine l-a pus în sertarul meu?!",
+      "controls": {
+       "emotions.angry": 3,
+       "delivery.loud": 1
+      },
+      "laci": true,
+      "max_tokens": 82
+     },
+     "gapMs": 150
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 7,
+      "text": "Ha-ha-ha!",
+      "controls": {
+       "emotions.happy": 4,
+       "expressive.expressive": 6
+      },
+      "laci": true,
+      "max_tokens": 41
+     },
+     "gapMs": 150
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 7,
+      "text": "Bine, măcar am râs.",
+      "controls": {
+       "emotions.angry": 3,
+       "delivery.loud": 1
+      },
+      "laci": true,
+      "max_tokens": 61
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [
+    "evenimentul „ras” este aproximat prin text rostit („Ha-ha-ha!”); ZONOS3 nu are sunete nonverbale native"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "9_pauze",
+   "id": "maia/pauze_in_fraza",
+   "character": "maia",
+   "text": "Am deschis ușa [pauză 500 ms] și am văzut cutia [pauză 1 s] de pe masă.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Am deschis ușa [pauză 500 ms] și am văzut cutia [pauză 1 s] de pe masă.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Am deschis ușa",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     },
+     {
+      "type": "pause",
+      "ms": 500
+     },
+     {
+      "type": "speech",
+      "text": "și am văzut cutia",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     },
+     {
+      "type": "pause",
+      "ms": 1000
+     },
+     {
+      "type": "speech",
+      "text": "de pe masă.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "speaker_mode": "embedding",
+    "seed": 7,
+    "text": "Am deschis ușa și am văzut cutia de pe masă.",
+    "laci": true,
+    "max_tokens": 110
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 7,
+      "text": "Am deschis ușa",
+      "laci": true,
+      "max_tokens": 51
+     },
+     "gapMs": 500
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 7,
+      "text": "și am văzut cutia",
+      "laci": true,
+      "max_tokens": 57
+     },
+     "gapMs": 1000
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 7,
+      "text": "de pe masă.",
+      "laci": true,
+      "max_tokens": 45
+     },
+     "gapMs": 0
+    }
+   ],
+   "segments": [
+    {
+     "start": 0,
+     "end": 14,
+     "state": "neutru",
+     "intensity": 1,
+     "source": "auto"
+    },
+    {
+     "start": 16,
+     "end": 33,
+     "state": "neutru",
+     "intensity": 1,
+     "source": "auto"
+    },
+    {
+     "start": 35,
+     "end": 46,
+     "state": "neutru",
+     "intensity": 1,
+     "source": "auto"
+    }
+   ],
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "9_pauze",
+   "id": "maia/pauze_doar_punctuatie",
+   "character": "maia",
+   "text": "Unu... Doi... Trei... Patru.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Unu... Doi... Trei... Patru.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Unu...",
+      "state": "ezitare",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.4,
+      "why": "puncte de suspensie"
+     },
+     {
+      "type": "speech",
+      "text": "Doi...",
+      "state": "ezitare",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.4,
+      "why": "puncte de suspensie"
+     },
+     {
+      "type": "speech",
+      "text": "Trei...",
+      "state": "ezitare",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.4,
+      "why": "puncte de suspensie"
+     },
+     {
+      "type": "speech",
+      "text": "Patru.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "speaker_mode": "embedding",
+    "seed": 7,
+    "text": "Unu... Doi... Trei... Patru.",
+    "control_spans": [
+     {
+      "start": 0,
+      "end": 6,
+      "controls": {
+       "disfluency.disfluent": 8,
+       "emotions.confused": 2
+      }
+     },
+     {
+      "start": 7,
+      "end": 13,
+      "controls": {
+       "disfluency.disfluent": 8,
+       "emotions.confused": 2
+      }
+     },
+     {
+      "start": 14,
+      "end": 21,
+      "controls": {
+       "disfluency.disfluent": 8,
+       "emotions.confused": 2
+      }
+     }
+    ],
+    "control_span_follow": "reading",
+    "laci": true,
+    "max_tokens": 110
+   },
+   "segments": [
+    {
+     "start": 0,
+     "end": 6,
+     "state": "ezitare",
+     "intensity": 1,
+     "source": "auto"
+    },
+    {
+     "start": 7,
+     "end": 13,
+     "state": "ezitare",
+     "intensity": 1,
+     "source": "auto"
+    },
+    {
+     "start": 14,
+     "end": 21,
+     "state": "ezitare",
+     "intensity": 1,
+     "source": "auto"
+    },
+    {
+     "start": 22,
+     "end": 28,
+     "state": "neutru",
+     "intensity": 1,
+     "source": "auto"
+    }
+   ],
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "4b_dialog_comic_pe_bucati",
+   "id": "L04_bunicul",
+   "character": "bunicul",
+   "text": "[râde] [vesel] Bine, bine, m-ai prins! [pauză 300 ms] [șoptit] Dar a mai rămas o bucată în cămară.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[râde] [vesel] Bine, bine, m-ai prins! [pauză 300 ms] [șoptit] Dar a mai rămas o bucată în cămară.",
+    "segments": [
+     {
+      "type": "event",
+      "event": "ras"
+     },
+     {
+      "type": "speech",
+      "text": "Bine, bine, m-ai prins!",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "pause",
+      "ms": 300
+     },
+     {
+      "type": "speech",
+      "text": "Dar a mai rămas o bucată în cămară.",
+      "state": "soapta",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "speaker_mode": "embedding",
+    "seed": 10,
+    "text": "Ha-ha-ha!",
+    "controls": {
+     "emotions.happy": 4,
+     "expressive.expressive": 6
+    },
+    "laci": true,
+    "max_tokens": 41
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 10,
+      "text": "Ha-ha-ha!",
+      "controls": {
+       "emotions.happy": 4,
+       "expressive.expressive": 6
+      },
+      "laci": true,
+      "max_tokens": 41
+     },
+     "gapMs": 150
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 10,
+      "text": "Bine, bine, m-ai prins!",
+      "controls": {
+       "emotions.happy": 3,
+       "expressive.expressive": 4
+      },
+      "laci": true,
+      "max_tokens": 69
+     },
+     "gapMs": 300
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "speaker_mode": "embedding",
+      "seed": 10,
+      "text": "Dar a mai rămas o bucată în cămară.",
+      "controls": {
+       "delivery.whisper": 1.5
+      },
+      "laci": true,
+      "max_tokens": 92
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [
+    "evenimentul „ras” este aproximat prin text rostit („Ha-ha-ha!”); ZONOS3 nu are sunete nonverbale native"
+   ],
+   "session": 1
+  }
+ ]
+}
