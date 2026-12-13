@@ -25,14 +25,18 @@ jobs:
           GIT_LFS_SKIP_SMUDGE=1 git fetch -q --depth 1 origin $Z3_COMMIT && git checkout -q FETCH_HEAD
           git submodule update --init --depth 1 servers/ggml/ggml third_party/zyphra-textnorm
       - uses: actions/cache@v4
-        with: { path: z3/servers/ggml/build, key: z3build-${{ env.Z3_COMMIT }}-v1 }
+        with:
+          path: z3/servers/ggml/build
+          key: z3build-${{ env.Z3_COMMIT }}-v1
       - name: Compilare CPU (fără GPU)
         run: |
           sudo apt-get -qq install -y ffmpeg cmake >/dev/null
           cd z3/servers/ggml && cmake -B build -DCMAKE_BUILD_TYPE=Release >/dev/null && cmake --build build -j4 2>&1 | tail -5
           ls -la build | grep -E "zonos3|cli" || true
       - uses: actions/cache@v4
-        with: { path: gguf, key: z3gguf-${{ env.Z3_COMMIT }}-v1 }
+        with:
+          path: gguf
+          key: z3gguf-${{ env.Z3_COMMIT }}-v1
       - name: Modelele (Apache-2.0)
         run: |
           pip install -q "huggingface_hub[cli]"
