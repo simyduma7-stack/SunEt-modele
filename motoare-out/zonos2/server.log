@@ -3,3 +3,151 @@ error: zonos2-q6_k.gguf (or another quant) not found (tried: )
 hint: download it with
   curl -L -o  https://huggingface.co/Zyphra/ZONOS2-GGUF/resolve/main/zonos2-q6_k.gguf (or another quant)
 or run the bundled start-zonos2 script, which fetches all models automatically.
+zonos2: backend = CPU | AMD EPYC 9V45 96-Core Processor
+zonos2: loaded 563 tensors, 6.32 GiB
+zonos2-server: emotion directions=z2/emotion_directions space=proj names=4 axes=2 calibrated=yes
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+spk: loaded 78 tensors (enc_dim=2048, block0_k=5, res_dils=2,3,4)
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+zonos2-server: backbone=g2/zonos2-q6_k.gguf dac=g2/dac.gguf spk=g2/spk-encoder.gguf backend=CPU batch=8 dac-threads=4
+zonos2-server: listening on http://127.0.0.1:1919  (UI: web/tts_ui.html)
+dac: H=32 eos=-1 -> 16384 samples = 0.37s, rms=0.2459 peak=0.7072
+dac: H=32 eos=-1 -> 16384 samples = 0.37s, rms=0.2459 peak=0.7072
+dac: H=32 eos=-1 -> 16384 samples = 0.37s, rms=0.2459 peak=0.7072
+dac: H=32 eos=-1 -> 16384 samples = 0.37s, rms=0.2459 peak=0.7072
+zonos2-server: backbone warmup (4 ladder widths) in 2367 ms
+dac: H=241 eos=231 -> 118272 samples = 2.68s, rms=0.1286 peak=0.7540
+dac: H=197 eos=187 -> 95744 samples = 2.17s, rms=0.0456 peak=0.3623
+dac: H=2000 eos=-1 -> 1024000 samples = 23.22s, rms=0.1079 peak=0.3565
+dac: H=185 eos=175 -> 89600 samples = 2.03s, rms=0.0583 peak=0.5627
+dac: H=225 eos=215 -> 110080 samples = 2.50s, rms=0.0521 peak=0.4817
+dac: H=216 eos=206 -> 105472 samples = 2.39s, rms=0.0340 peak=0.2644
+dac: H=207 eos=197 -> 100864 samples = 2.29s, rms=0.0685 peak=0.4067
+dac: H=195 eos=185 -> 94720 samples = 2.15s, rms=0.0271 peak=0.2663
+dac: H=241 eos=231 -> 118272 samples = 2.68s, rms=0.1286 peak=0.7540
+dac: H=218 eos=208 -> 106496 samples = 2.41s, rms=0.0982 peak=0.7715
+dac: H=241 eos=231 -> 118272 samples = 2.68s, rms=0.1286 peak=0.7540
+dac: H=2000 eos=-1 -> 1024000 samples = 23.22s, rms=0.1112 peak=0.9960
+dac: H=407 eos=397 -> 203264 samples = 4.61s, rms=0.0343 peak=0.1982
+dac: H=241 eos=231 -> 118272 samples = 2.68s, rms=0.1286 peak=0.7540
+dac: H=234 eos=224 -> 114688 samples = 2.60s, rms=0.0927 peak=0.8034
+dac: H=300 eos=290 -> 148480 samples = 3.37s, rms=0.0207 peak=0.1257
+dac: H=210 eos=200 -> 102400 samples = 2.32s, rms=0.0501 peak=0.3920
+dac: H=211 eos=201 -> 102912 samples = 2.33s, rms=0.0573 peak=0.5151
+dac: H=249 eos=239 -> 122368 samples = 2.77s, rms=0.0849 peak=0.4888
+dac: H=225 eos=215 -> 110080 samples = 2.50s, rms=0.0476 peak=0.2745
+dac: H=2000 eos=-1 -> 1024000 samples = 23.22s, rms=0.0604 peak=0.5819
+dac: H=241 eos=231 -> 118272 samples = 2.68s, rms=0.1286 peak=0.7540
+dac: H=2000 eos=-1 -> 1024000 samples = 23.22s, rms=0.0220 peak=0.1850
+dac: H=241 eos=231 -> 118272 samples = 2.68s, rms=0.1286 peak=0.7540
+dac: H=269 eos=259 -> 132608 samples = 3.01s, rms=0.0585 peak=0.3656
+dac: H=443 eos=433 -> 221696 samples = 5.03s, rms=0.0204 peak=0.0898
+dac: H=158 eos=148 -> 75776 samples = 1.72s, rms=0.0474 peak=0.4687
+dac: H=80 eos=70 -> 35840 samples = 0.81s, rms=0.0327 peak=0.2562
+dac: H=221 eos=211 -> 108032 samples = 2.45s, rms=0.0121 peak=0.0662
+dac: H=221 eos=211 -> 108032 samples = 2.45s, rms=0.0529 peak=0.3568
+dac: H=132 eos=122 -> 62464 samples = 1.42s, rms=0.0968 peak=0.4873
+dac: H=1934 eos=1924 -> 985088 samples = 22.34s, rms=0.2330 peak=0.9986
+dac: H=75 eos=65 -> 33280 samples = 0.75s, rms=0.1484 peak=0.9402
+dac: H=170 eos=160 -> 81920 samples = 1.86s, rms=0.0673 peak=0.5582
+dac: H=132 eos=122 -> 62464 samples = 1.42s, rms=0.0968 peak=0.4873
+dac: H=241 eos=231 -> 118272 samples = 2.68s, rms=0.1286 peak=0.7540
+dac: H=248 eos=238 -> 121856 samples = 2.76s, rms=0.1397 peak=0.6145
+dac: H=262 eos=252 -> 129024 samples = 2.93s, rms=0.0785 peak=0.3808
+dac: H=131 eos=121 -> 61952 samples = 1.40s, rms=0.1296 peak=0.5233
+dac: H=241 eos=231 -> 118272 samples = 2.68s, rms=0.1286 peak=0.7540
+dac: H=248 eos=238 -> 121856 samples = 2.76s, rms=0.1397 peak=0.6145
+dac: H=262 eos=252 -> 129024 samples = 2.93s, rms=0.0785 peak=0.3808
+dac: H=131 eos=121 -> 61952 samples = 1.40s, rms=0.1296 peak=0.5233
+dac: H=214 eos=204 -> 104448 samples = 2.37s, rms=0.1417 peak=0.9151
+dac: H=465 eos=455 -> 232960 samples = 5.28s, rms=0.0814 peak=0.4157
+dac: H=425 eos=415 -> 212480 samples = 4.82s, rms=0.0379 peak=0.1859
+dac: H=227 eos=217 -> 111104 samples = 2.52s, rms=0.0490 peak=0.4771
+dac: H=368 eos=358 -> 183296 samples = 4.16s, rms=0.1338 peak=0.7481
+dac: H=232 eos=222 -> 113664 samples = 2.58s, rms=0.0820 peak=0.3460
+dac: H=338 eos=328 -> 167936 samples = 3.81s, rms=0.0960 peak=0.5594
+dac: H=248 eos=238 -> 121856 samples = 2.76s, rms=0.0831 peak=0.5331
+dac: H=214 eos=204 -> 104448 samples = 2.37s, rms=0.1417 peak=0.9151
+dac: H=207 eos=197 -> 100864 samples = 2.29s, rms=0.0781 peak=0.4108
+dac: H=214 eos=204 -> 104448 samples = 2.37s, rms=0.1417 peak=0.9151
+dac: H=405 eos=395 -> 202240 samples = 4.59s, rms=0.0829 peak=0.6084
+dac: H=2000 eos=-1 -> 1024000 samples = 23.22s, rms=0.0779 peak=0.4268
+dac: H=214 eos=204 -> 104448 samples = 2.37s, rms=0.1417 peak=0.9151
+dac: H=230 eos=220 -> 112640 samples = 2.55s, rms=0.1398 peak=0.8946
+dac: H=261 eos=251 -> 128512 samples = 2.91s, rms=0.2181 peak=0.8168
+dac: H=200 eos=190 -> 97280 samples = 2.21s, rms=0.0392 peak=0.2739
+dac: H=195 eos=185 -> 94720 samples = 2.15s, rms=0.0311 peak=0.2941
+dac: H=287 eos=277 -> 141824 samples = 3.22s, rms=0.0464 peak=0.3804
+dac: H=243 eos=233 -> 119296 samples = 2.71s, rms=0.1023 peak=0.7017
+dac: H=273 eos=263 -> 134656 samples = 3.05s, rms=0.0677 peak=0.3976
+dac: H=214 eos=204 -> 104448 samples = 2.37s, rms=0.1417 peak=0.9151
+dac: H=237 eos=227 -> 116224 samples = 2.64s, rms=0.1854 peak=0.9726
+dac: H=214 eos=204 -> 104448 samples = 2.37s, rms=0.1417 peak=0.9151
+dac: H=331 eos=321 -> 164352 samples = 3.73s, rms=0.0555 peak=0.4545
+dac: H=370 eos=360 -> 184320 samples = 4.18s, rms=0.0350 peak=0.2780
+dac: H=273 eos=263 -> 134656 samples = 3.05s, rms=0.1345 peak=0.6053
+dac: H=115 eos=105 -> 53760 samples = 1.22s, rms=0.1575 peak=0.8260
+dac: H=320 eos=310 -> 158720 samples = 3.60s, rms=0.0679 peak=0.3571
+dac: H=182 eos=172 -> 88064 samples = 2.00s, rms=0.0707 peak=0.5457
+dac: H=160 eos=150 -> 76800 samples = 1.74s, rms=0.1716 peak=0.9953
+dac: H=2000 eos=-1 -> 1024000 samples = 23.22s, rms=0.0853 peak=0.3591
+dac: H=115 eos=105 -> 53760 samples = 1.22s, rms=0.1251 peak=0.7923
+dac: H=172 eos=162 -> 82944 samples = 1.88s, rms=0.1497 peak=0.8091
+dac: H=160 eos=150 -> 76800 samples = 1.74s, rms=0.1716 peak=0.9953
+dac: H=214 eos=204 -> 104448 samples = 2.37s, rms=0.1417 peak=0.9151
+dac: H=227 eos=217 -> 111104 samples = 2.52s, rms=0.1198 peak=0.7942
+dac: H=193 eos=183 -> 93696 samples = 2.12s, rms=0.1230 peak=0.6855
+dac: H=138 eos=128 -> 65536 samples = 1.49s, rms=0.1887 peak=0.9135
+dac: H=214 eos=204 -> 104448 samples = 2.37s, rms=0.1417 peak=0.9151
+dac: H=227 eos=217 -> 111104 samples = 2.52s, rms=0.1198 peak=0.7942
+dac: H=193 eos=183 -> 93696 samples = 2.12s, rms=0.1230 peak=0.6855
+dac: H=138 eos=128 -> 65536 samples = 1.49s, rms=0.1887 peak=0.9135
+dac: H=255 eos=245 -> 125440 samples = 2.84s, rms=0.1029 peak=0.4885
+dac: H=262 eos=252 -> 129024 samples = 2.93s, rms=0.1387 peak=0.9167
+dac: H=2000 eos=-1 -> 1024000 samples = 23.22s, rms=0.0756 peak=0.7907
+dac: H=244 eos=234 -> 119808 samples = 2.72s, rms=0.0619 peak=0.5326
+dac: H=255 eos=245 -> 125440 samples = 2.84s, rms=0.1000 peak=0.6589
+dac: H=125 eos=115 -> 58880 samples = 1.34s, rms=0.0206 peak=0.0933
+dac: H=55 eos=45 -> 23040 samples = 0.52s, rms=0.1835 peak=0.9957
+dac: H=272 eos=262 -> 134144 samples = 3.04s, rms=0.0749 peak=0.3930
+dac: H=133 eos=123 -> 62976 samples = 1.43s, rms=0.0291 peak=0.2441
+dac: H=174 eos=164 -> 83968 samples = 1.90s, rms=0.0679 peak=0.3599
+dac: H=2000 eos=-1 -> 1024000 samples = 23.22s, rms=0.0250 peak=0.2483
+dac: H=252 eos=242 -> 123904 samples = 2.81s, rms=0.1264 peak=0.6639
+dac: H=193 eos=183 -> 93696 samples = 2.12s, rms=0.1404 peak=0.6217
+dac: H=76 eos=66 -> 33792 samples = 0.77s, rms=0.1486 peak=0.7018
+dac: H=153 eos=143 -> 73216 samples = 1.66s, rms=0.0748 peak=0.5351
+dac: H=165 eos=155 -> 79360 samples = 1.80s, rms=0.1739 peak=0.6813
+dac: H=165 eos=155 -> 79360 samples = 1.80s, rms=0.1739 peak=0.6813
+dac: H=165 eos=155 -> 79360 samples = 1.80s, rms=0.1739 peak=0.6813
+dac: H=41 eos=31 -> 15872 samples = 0.36s, rms=0.1435 peak=0.4969
+dac: H=48 eos=38 -> 19456 samples = 0.44s, rms=0.0758 peak=0.3863
+dac: H=55 eos=45 -> 23040 samples = 0.52s, rms=0.1235 peak=0.4202
+dac: H=55 eos=45 -> 23040 samples = 0.52s, rms=0.0700 peak=0.4119
+zonos2: backend = CPU | AMD EPYC 9V45 96-Core Processor
+zonos2: loaded 563 tensors, 6.32 GiB
+zonos2-server: emotion directions=z2/emotion_directions space=proj names=4 axes=2 calibrated=yes
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+spk: loaded 78 tensors (enc_dim=2048, block0_k=5, res_dils=2,3,4)
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+dac: loaded 128 tensors on CPU (latent=1024 dec_dim=1536 hop=512 sr=44100)
+zonos2-server: backbone=g2/zonos2-q6_k.gguf dac=g2/dac.gguf spk=g2/spk-encoder.gguf backend=CPU batch=8 dac-threads=4
+zonos2-server: listening on http://127.0.0.1:1919  (UI: web/tts_ui.html)
+dac: H=32 eos=-1 -> 16384 samples = 0.37s, rms=0.2459 peak=0.7072
+dac: H=32 eos=-1 -> 16384 samples = 0.37s, rms=0.2459 peak=0.7072
+dac: H=32 eos=-1 -> 16384 samples = 0.37s, rms=0.2459 peak=0.7072
+dac: H=32 eos=-1 -> 16384 samples = 0.37s, rms=0.2459 peak=0.7072
+zonos2-server: backbone warmup (4 ladder widths) in 2890 ms
+dac: H=241 eos=231 -> 118272 samples = 2.68s, rms=0.1286 peak=0.7540
+dac: H=248 eos=238 -> 121856 samples = 2.76s, rms=0.1397 peak=0.6145
+dac: H=262 eos=252 -> 129024 samples = 2.93s, rms=0.0785 peak=0.3808
+dac: H=131 eos=121 -> 61952 samples = 1.40s, rms=0.1296 peak=0.5233
+dac: H=214 eos=204 -> 104448 samples = 2.37s, rms=0.1417 peak=0.9151
+dac: H=227 eos=217 -> 111104 samples = 2.52s, rms=0.1198 peak=0.7942
+dac: H=193 eos=183 -> 93696 samples = 2.12s, rms=0.1230 peak=0.6855
+dac: H=138 eos=128 -> 65536 samples = 1.49s, rms=0.1887 peak=0.9135
