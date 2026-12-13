@@ -1,0 +1,66 @@
+[
+ {
+  "id": "maia_01_neutru",
+  "request": {
+   "language": "ro",
+   "stream": false,
+   "format": "wav",
+   "speaker_mode": "embedding",
+   "seed": 7,
+   "text": "Nu pot să cred că ai făcut asta din nou.",
+   "laci": true,
+   "max_tokens": 102
+  }
+ },
+ {
+  "id": "maia_02_bucurie",
+  "request": {
+   "language": "ro",
+   "stream": false,
+   "format": "wav",
+   "speaker_mode": "embedding",
+   "seed": 7,
+   "text": "Nu pot să cred că ai făcut asta din nou.",
+   "controls": {
+    "emotions.happy": 3,
+    "expressive.expressive": 4
+   },
+   "laci": true,
+   "max_tokens": 102
+  }
+ },
+ {
+  "id": "maia_03_tristete",
+  "request": {
+   "language": "ro",
+   "stream": false,
+   "format": "wav",
+   "speaker_mode": "embedding",
+   "seed": 7,
+   "text": "Nu pot să cred că ai făcut asta din nou.",
+   "controls": {
+    "emotions.sad": 5,
+    "delivery.tempo": -0.5
+   },
+   "laci": true,
+   "max_tokens": 125
+  }
+ },
+ {
+  "id": "maia_04_furie",
+  "request": {
+   "language": "ro",
+   "stream": false,
+   "format": "wav",
+   "speaker_mode": "embedding",
+   "seed": 7,
+   "text": "Nu pot să cred că ai făcut asta din nou.",
+   "controls": {
+    "emotions.angry": 3,
+    "delivery.loud": 1
+   },
+   "laci": true,
+   "max_tokens": 102
+  }
+ }
+]
