@@ -1,0 +1,27 @@
+name: Publică un modul SunEt Multimotor
+
+# Fiecare folder module-src/<tag>/ devine un release public <tag> cu fișierele lui și SHA256SUMS.txt.
+# SunEt Multimotor descarcă modulele de aici, cu verificare SHA-256.
+on:
+  push:
+    paths: ['module-src/**', '.github/workflows/module-release.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Creează release-urile lipsă
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for d in module-src/*/; do
+            tag=$(basename "$d")
+            if gh release view "$tag" >/dev/null 2>&1; then echo "$tag există"; continue; fi
+            (cd "$d" && sha256sum * > SHA256SUMS.txt && cat SHA256SUMS.txt)
+            gh release create "$tag" "$d"* --title "Modul SunEt Multimotor: $tag" --notes "Resurse pentru SunEt Multimotor, descărcate din aplicație cu verificare SHA-256."
+          done
