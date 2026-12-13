@@ -1,0 +1,3934 @@
+{
+ "format": "sunet.engine-jobs/1",
+ "engine": "zonos2",
+ "jobs": [
+  {
+   "lot": "1_toate_starile",
+   "id": "maia/01_neutru",
+   "character": "maia",
+   "text": "[neutru] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[neutru] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "maia/02_bucurie",
+   "character": "maia",
+   "text": "[vesel] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[vesel] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "happy": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "maia/03_tristete",
+   "character": "maia",
+   "text": "[trist] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[trist] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "tristete",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "sad": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "maia/04_furie",
+   "character": "maia",
+   "text": "[furios] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[furios] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "furie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "angry": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "maia/05_frica",
+   "character": "maia",
+   "text": "[speriat] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[speriat] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "frica",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_valence": -0.6,
+    "emotion_arousal": 0.8,
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "starea „frica” este aproximată prin valență/excitare"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "maia/06_surpriza",
+   "character": "maia",
+   "text": "[surprins] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[surprins] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "surpriza",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "surprised": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "maia/07_ironie",
+   "character": "maia",
+   "text": "[ironic] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[ironic] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "ironie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_valence": -0.3,
+    "emotion_arousal": -0.2,
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "starea „ironie” este aproximată prin valență/excitare"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "maia/08_sarcasm",
+   "character": "maia",
+   "text": "[sarcastic] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[sarcastic] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "sarcasm",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "angry": 0.3
+    },
+    "emotion_valence": -0.5,
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "starea „sarcasm” este aproximată prin valență/excitare"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "maia/09_soapta",
+   "character": "maia",
+   "text": "[șoptit] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[șoptit] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "soapta",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [
+    "starea „soapta” nu există în ZONOS2; se citește neutru"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "maia/10_exclamatie",
+   "character": "maia",
+   "text": "[exclamativ] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[exclamativ] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "exclamatie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_arousal": 1,
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "maia/11_ezitare",
+   "character": "maia",
+   "text": "[ezitant] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[ezitant] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "ezitare",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [
+    "starea „ezitare” nu există în ZONOS2; se citește neutru"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "maia/12_ras",
+   "character": "maia",
+   "text": "[vesel] Nu pot să cred că ai făcut asta din nou! [râde]",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[vesel] Nu pot să cred că ai făcut asta din nou! [râde]",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou!",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "event",
+      "event": "ras"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou! Ha-ha-ha!",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "happy": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "evenimentul „ras” este aproximat prin text rostit („Ha-ha-ha!”)"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "maia/13_oftat",
+   "character": "maia",
+   "text": "[oftează] [trist] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[oftează] [trist] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "event",
+      "event": "oftat"
+     },
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "tristete",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Of… Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "sad": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "evenimentul „oftat” este aproximat prin text rostit („Of…”)"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "maia/01_neutru",
+   "character": "maia",
+   "text": "[neutru] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[neutru] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "maia/02_bucurie",
+   "character": "maia",
+   "text": "[vesel] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[vesel] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "happy": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "maia/03_tristete",
+   "character": "maia",
+   "text": "[trist] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[trist] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "tristete",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "sad": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "maia/04_furie",
+   "character": "maia",
+   "text": "[furios] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[furios] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "furie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "angry": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "maia/05_frica",
+   "character": "maia",
+   "text": "[speriat] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[speriat] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "frica",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_valence": -0.6,
+    "emotion_arousal": 0.8,
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "starea „frica” este aproximată prin valență/excitare"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "maia/06_surpriza",
+   "character": "maia",
+   "text": "[surprins] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[surprins] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "surpriza",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "surprised": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "maia/07_ironie",
+   "character": "maia",
+   "text": "[ironic] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[ironic] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "ironie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_valence": -0.3,
+    "emotion_arousal": -0.2,
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "starea „ironie” este aproximată prin valență/excitare"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "maia/08_sarcasm",
+   "character": "maia",
+   "text": "[sarcastic] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[sarcastic] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "sarcasm",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "angry": 0.3
+    },
+    "emotion_valence": -0.5,
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "starea „sarcasm” este aproximată prin valență/excitare"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "maia/09_soapta",
+   "character": "maia",
+   "text": "[șoptit] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[șoptit] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "soapta",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [
+    "starea „soapta” nu există în ZONOS2; se citește neutru"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "maia/10_exclamatie",
+   "character": "maia",
+   "text": "[exclamativ] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[exclamativ] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "exclamatie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_arousal": 1,
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "maia/11_ezitare",
+   "character": "maia",
+   "text": "[ezitant] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[ezitant] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "ezitare",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [
+    "starea „ezitare” nu există în ZONOS2; se citește neutru"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "maia/12_ras",
+   "character": "maia",
+   "text": "[vesel] Nu pot să cred că ai făcut asta din nou! [râde]",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[vesel] Nu pot să cred că ai făcut asta din nou! [râde]",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou!",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "event",
+      "event": "ras"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou! Ha-ha-ha!",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "happy": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "evenimentul „ras” este aproximat prin text rostit („Ha-ha-ha!”)"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "maia/13_oftat",
+   "character": "maia",
+   "text": "[oftează] [trist] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[oftează] [trist] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "event",
+      "event": "oftat"
+     },
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "tristete",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Of… Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "sad": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "evenimentul „oftat” este aproximat prin text rostit („Of…”)"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "2_emotie_schimbata",
+   "id": "maia",
+   "character": "maia",
+   "text": "[vesel] Am câștigat la loterie! [surprins] Stai... [trist] biletul e de anul trecut. [furios] Cine l-a pus în sertarul meu?! [râde] Bine, măcar am râs.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[vesel] Am câștigat la loterie! [surprins] Stai... [trist] biletul e de anul trecut. [furios] Cine l-a pus în sertarul meu?! [râde] Bine, măcar am râs.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Am câștigat la loterie!",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "Stai...",
+      "state": "surpriza",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "biletul e de anul trecut.",
+      "state": "tristete",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "Cine l-a pus în sertarul meu?!",
+      "state": "furie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "event",
+      "event": "ras"
+     },
+     {
+      "type": "speech",
+      "text": "Bine, măcar am râs.",
+      "state": "furie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Am câștigat la loterie!",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "happy": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Am câștigat la loterie!",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "happy": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Stai...",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "surprised": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "biletul e de anul trecut.",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "sad": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Cine l-a pus în sertarul meu?!",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "angry": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Ha-ha-ha!",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "happy": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Bine, măcar am râs.",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "angry": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [
+    "evenimentul „ras” este aproximat prin text rostit („Ha-ha-ha!”)"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "5_sintaxa_din_cerere",
+   "id": "maia",
+   "character": "maia",
+   "text": "[ironic] Serios? [pauză 500 ms] Chiar crezi că te cred? [râde]",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[ironic] Serios? [pauză 500 ms] Chiar crezi că te cred? [râde]",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Serios?",
+      "state": "ironie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "pause",
+      "ms": 500
+     },
+     {
+      "type": "speech",
+      "text": "Chiar crezi că te cred?",
+      "state": "ironie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "event",
+      "event": "ras"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Serios?",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_valence": -0.3,
+    "emotion_arousal": -0.2,
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Serios?",
+      "emotion_enabled": true,
+      "emotion_sliders": {},
+      "emotion_valence": -0.3,
+      "emotion_arousal": -0.2,
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 500
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Chiar crezi că te cred?",
+      "emotion_enabled": true,
+      "emotion_sliders": {},
+      "emotion_valence": -0.3,
+      "emotion_arousal": -0.2,
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Ha-ha-ha!",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "happy": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [
+    "starea „ironie” este aproximată prin valență/excitare",
+    "evenimentul „ras” este aproximat prin text rostit („Ha-ha-ha!”)"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "6_fraze_fara_dirijare",
+   "id": "maia/S1",
+   "character": "maia",
+   "text": "Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "6_fraze_fara_dirijare",
+   "id": "maia/S2",
+   "character": "maia",
+   "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Mâine plecăm la bunici cu trenul de dimineață."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "6_fraze_fara_dirijare",
+   "id": "maia/S3",
+   "character": "maia",
+   "text": "Am deschis ușa și am văzut cutia de pe masă.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Am deschis ușa și am văzut cutia de pe masă.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Am deschis ușa și am văzut cutia de pe masă.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Am deschis ușa și am văzut cutia de pe masă."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "6_fraze_fara_dirijare",
+   "id": "maia/S4",
+   "character": "maia",
+   "text": "Ai venit exact la timp.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Ai venit exact la timp.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Ai venit exact la timp.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Ai venit exact la timp."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "8_identitate",
+   "id": "maia/S1_sesiunea1",
+   "character": "maia",
+   "text": "Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "8_identitate",
+   "id": "maia/S1_sesiunea2",
+   "character": "maia",
+   "text": "Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [],
+   "session": 2
+  },
+  {
+   "lot": "8_identitate",
+   "id": "maia/S2_sesiunea1",
+   "character": "maia",
+   "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Mâine plecăm la bunici cu trenul de dimineață."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "8_identitate",
+   "id": "maia/S2_sesiunea2",
+   "character": "maia",
+   "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Mâine plecăm la bunici cu trenul de dimineață."
+   },
+   "warnings": [],
+   "session": 2
+  },
+  {
+   "lot": "8_identitate",
+   "id": "maia/S3_sesiunea1",
+   "character": "maia",
+   "text": "Am deschis ușa și am văzut cutia de pe masă.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Am deschis ușa și am văzut cutia de pe masă.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Am deschis ușa și am văzut cutia de pe masă.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Am deschis ușa și am văzut cutia de pe masă."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "8_identitate",
+   "id": "maia/S3_sesiunea2",
+   "character": "maia",
+   "text": "Am deschis ușa și am văzut cutia de pe masă.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Am deschis ușa și am văzut cutia de pe masă.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Am deschis ușa și am văzut cutia de pe masă.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Am deschis ușa și am văzut cutia de pe masă."
+   },
+   "warnings": [],
+   "session": 2
+  },
+  {
+   "lot": "8_identitate",
+   "id": "maia/S4_sesiunea1",
+   "character": "maia",
+   "text": "Ai venit exact la timp.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Ai venit exact la timp.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Ai venit exact la timp.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Ai venit exact la timp."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "8_identitate",
+   "id": "maia/S4_sesiunea2",
+   "character": "maia",
+   "text": "Ai venit exact la timp.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Ai venit exact la timp.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Ai venit exact la timp.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Ai venit exact la timp."
+   },
+   "warnings": [],
+   "session": 2
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "bunicul/01_neutru",
+   "character": "bunicul",
+   "text": "[neutru] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[neutru] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "bunicul/02_bucurie",
+   "character": "bunicul",
+   "text": "[vesel] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[vesel] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "happy": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "bunicul/03_tristete",
+   "character": "bunicul",
+   "text": "[trist] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[trist] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "tristete",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "sad": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "bunicul/04_furie",
+   "character": "bunicul",
+   "text": "[furios] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[furios] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "furie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "angry": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "bunicul/05_frica",
+   "character": "bunicul",
+   "text": "[speriat] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[speriat] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "frica",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_valence": -0.6,
+    "emotion_arousal": 0.8,
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "starea „frica” este aproximată prin valență/excitare"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "bunicul/06_surpriza",
+   "character": "bunicul",
+   "text": "[surprins] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[surprins] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "surpriza",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "surprised": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "bunicul/07_ironie",
+   "character": "bunicul",
+   "text": "[ironic] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[ironic] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "ironie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_valence": -0.3,
+    "emotion_arousal": -0.2,
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "starea „ironie” este aproximată prin valență/excitare"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "bunicul/08_sarcasm",
+   "character": "bunicul",
+   "text": "[sarcastic] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[sarcastic] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "sarcasm",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "angry": 0.3
+    },
+    "emotion_valence": -0.5,
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "starea „sarcasm” este aproximată prin valență/excitare"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "bunicul/09_soapta",
+   "character": "bunicul",
+   "text": "[șoptit] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[șoptit] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "soapta",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [
+    "starea „soapta” nu există în ZONOS2; se citește neutru"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "bunicul/10_exclamatie",
+   "character": "bunicul",
+   "text": "[exclamativ] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[exclamativ] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "exclamatie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_arousal": 1,
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "bunicul/11_ezitare",
+   "character": "bunicul",
+   "text": "[ezitant] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[ezitant] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "ezitare",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [
+    "starea „ezitare” nu există în ZONOS2; se citește neutru"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "bunicul/12_ras",
+   "character": "bunicul",
+   "text": "[vesel] Nu pot să cred că ai făcut asta din nou! [râde]",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[vesel] Nu pot să cred că ai făcut asta din nou! [râde]",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou!",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "event",
+      "event": "ras"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou! Ha-ha-ha!",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "happy": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "evenimentul „ras” este aproximat prin text rostit („Ha-ha-ha!”)"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1_toate_starile",
+   "id": "bunicul/13_oftat",
+   "character": "bunicul",
+   "text": "[oftează] [trist] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[oftează] [trist] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "event",
+      "event": "oftat"
+     },
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "tristete",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Of… Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "sad": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "evenimentul „oftat” este aproximat prin text rostit („Of…”)"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "bunicul/01_neutru",
+   "character": "bunicul",
+   "text": "[neutru] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[neutru] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "bunicul/02_bucurie",
+   "character": "bunicul",
+   "text": "[vesel] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[vesel] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "happy": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "bunicul/03_tristete",
+   "character": "bunicul",
+   "text": "[trist] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[trist] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "tristete",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "sad": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "bunicul/04_furie",
+   "character": "bunicul",
+   "text": "[furios] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[furios] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "furie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "angry": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "bunicul/05_frica",
+   "character": "bunicul",
+   "text": "[speriat] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[speriat] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "frica",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_valence": -0.6,
+    "emotion_arousal": 0.8,
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "starea „frica” este aproximată prin valență/excitare"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "bunicul/06_surpriza",
+   "character": "bunicul",
+   "text": "[surprins] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[surprins] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "surpriza",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "surprised": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "bunicul/07_ironie",
+   "character": "bunicul",
+   "text": "[ironic] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[ironic] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "ironie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_valence": -0.3,
+    "emotion_arousal": -0.2,
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "starea „ironie” este aproximată prin valență/excitare"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "bunicul/08_sarcasm",
+   "character": "bunicul",
+   "text": "[sarcastic] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[sarcastic] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "sarcasm",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "angry": 0.3
+    },
+    "emotion_valence": -0.5,
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "starea „sarcasm” este aproximată prin valență/excitare"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "bunicul/09_soapta",
+   "character": "bunicul",
+   "text": "[șoptit] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[șoptit] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "soapta",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [
+    "starea „soapta” nu există în ZONOS2; se citește neutru"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "bunicul/10_exclamatie",
+   "character": "bunicul",
+   "text": "[exclamativ] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[exclamativ] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "exclamatie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_arousal": 1,
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "bunicul/11_ezitare",
+   "character": "bunicul",
+   "text": "[ezitant] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[ezitant] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "ezitare",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [
+    "starea „ezitare” nu există în ZONOS2; se citește neutru"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "bunicul/12_ras",
+   "character": "bunicul",
+   "text": "[vesel] Nu pot să cred că ai făcut asta din nou! [râde]",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[vesel] Nu pot să cred că ai făcut asta din nou! [râde]",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou!",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "event",
+      "event": "ras"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou! Ha-ha-ha!",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "happy": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "evenimentul „ras” este aproximat prin text rostit („Ha-ha-ha!”)"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "1b_toate_starile_intens",
+   "id": "bunicul/13_oftat",
+   "character": "bunicul",
+   "text": "[oftează] [trist] Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[oftează] [trist] Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "event",
+      "event": "oftat"
+     },
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "tristete",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Of… Nu pot să cred că ai făcut asta din nou.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "sad": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "emotion_strength": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "evenimentul „oftat” este aproximat prin text rostit („Of…”)"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "2_emotie_schimbata",
+   "id": "bunicul",
+   "character": "bunicul",
+   "text": "[vesel] Am câștigat la loterie! [surprins] Stai... [trist] biletul e de anul trecut. [furios] Cine l-a pus în sertarul meu?! [râde] Bine, măcar am râs.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[vesel] Am câștigat la loterie! [surprins] Stai... [trist] biletul e de anul trecut. [furios] Cine l-a pus în sertarul meu?! [râde] Bine, măcar am râs.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Am câștigat la loterie!",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "Stai...",
+      "state": "surpriza",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "biletul e de anul trecut.",
+      "state": "tristete",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "Cine l-a pus în sertarul meu?!",
+      "state": "furie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "event",
+      "event": "ras"
+     },
+     {
+      "type": "speech",
+      "text": "Bine, măcar am râs.",
+      "state": "furie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Am câștigat la loterie!",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "happy": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Am câștigat la loterie!",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "happy": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Stai...",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "surprised": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "biletul e de anul trecut.",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "sad": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Cine l-a pus în sertarul meu?!",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "angry": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Ha-ha-ha!",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "happy": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Bine, măcar am râs.",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "angry": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [
+    "evenimentul „ras” este aproximat prin text rostit („Ha-ha-ha!”)"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "5_sintaxa_din_cerere",
+   "id": "bunicul",
+   "character": "bunicul",
+   "text": "[ironic] Serios? [pauză 500 ms] Chiar crezi că te cred? [râde]",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[ironic] Serios? [pauză 500 ms] Chiar crezi că te cred? [râde]",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Serios?",
+      "state": "ironie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "pause",
+      "ms": 500
+     },
+     {
+      "type": "speech",
+      "text": "Chiar crezi că te cred?",
+      "state": "ironie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "event",
+      "event": "ras"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Serios?",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_valence": -0.3,
+    "emotion_arousal": -0.2,
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Serios?",
+      "emotion_enabled": true,
+      "emotion_sliders": {},
+      "emotion_valence": -0.3,
+      "emotion_arousal": -0.2,
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 500
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Chiar crezi că te cred?",
+      "emotion_enabled": true,
+      "emotion_sliders": {},
+      "emotion_valence": -0.3,
+      "emotion_arousal": -0.2,
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Ha-ha-ha!",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "happy": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [
+    "starea „ironie” este aproximată prin valență/excitare",
+    "evenimentul „ras” este aproximat prin text rostit („Ha-ha-ha!”)"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "6_fraze_fara_dirijare",
+   "id": "bunicul/S1",
+   "character": "bunicul",
+   "text": "Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "6_fraze_fara_dirijare",
+   "id": "bunicul/S2",
+   "character": "bunicul",
+   "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Mâine plecăm la bunici cu trenul de dimineață."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "6_fraze_fara_dirijare",
+   "id": "bunicul/S3",
+   "character": "bunicul",
+   "text": "Am deschis ușa și am văzut cutia de pe masă.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Am deschis ușa și am văzut cutia de pe masă.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Am deschis ușa și am văzut cutia de pe masă.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Am deschis ușa și am văzut cutia de pe masă."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "6_fraze_fara_dirijare",
+   "id": "bunicul/S4",
+   "character": "bunicul",
+   "text": "Ai venit exact la timp.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Ai venit exact la timp.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Ai venit exact la timp.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Ai venit exact la timp."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "8_identitate",
+   "id": "bunicul/S1_sesiunea1",
+   "character": "bunicul",
+   "text": "Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "8_identitate",
+   "id": "bunicul/S1_sesiunea2",
+   "character": "bunicul",
+   "text": "Nu pot să cred că ai făcut asta din nou.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Nu pot să cred că ai făcut asta din nou.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Nu pot să cred că ai făcut asta din nou.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Nu pot să cred că ai făcut asta din nou."
+   },
+   "warnings": [],
+   "session": 2
+  },
+  {
+   "lot": "8_identitate",
+   "id": "bunicul/S2_sesiunea1",
+   "character": "bunicul",
+   "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Mâine plecăm la bunici cu trenul de dimineață."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "8_identitate",
+   "id": "bunicul/S2_sesiunea2",
+   "character": "bunicul",
+   "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Mâine plecăm la bunici cu trenul de dimineață.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Mâine plecăm la bunici cu trenul de dimineață."
+   },
+   "warnings": [],
+   "session": 2
+  },
+  {
+   "lot": "8_identitate",
+   "id": "bunicul/S3_sesiunea1",
+   "character": "bunicul",
+   "text": "Am deschis ușa și am văzut cutia de pe masă.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Am deschis ușa și am văzut cutia de pe masă.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Am deschis ușa și am văzut cutia de pe masă.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Am deschis ușa și am văzut cutia de pe masă."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "8_identitate",
+   "id": "bunicul/S3_sesiunea2",
+   "character": "bunicul",
+   "text": "Am deschis ușa și am văzut cutia de pe masă.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Am deschis ușa și am văzut cutia de pe masă.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Am deschis ușa și am văzut cutia de pe masă.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Am deschis ușa și am văzut cutia de pe masă."
+   },
+   "warnings": [],
+   "session": 2
+  },
+  {
+   "lot": "8_identitate",
+   "id": "bunicul/S4_sesiunea1",
+   "character": "bunicul",
+   "text": "Ai venit exact la timp.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Ai venit exact la timp.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Ai venit exact la timp.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Ai venit exact la timp."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "8_identitate",
+   "id": "bunicul/S4_sesiunea2",
+   "character": "bunicul",
+   "text": "Ai venit exact la timp.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Ai venit exact la timp.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Ai venit exact la timp.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Ai venit exact la timp."
+   },
+   "warnings": [],
+   "session": 2
+  },
+  {
+   "lot": "3_dialog_natural_fara_indicatii",
+   "id": "L01_maia",
+   "character": "maia",
+   "text": "Bunicule, ai văzut unde mi-am lăsat ghiozdanul?",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Bunicule, ai văzut unde mi-am lăsat ghiozdanul?",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Bunicule, ai văzut unde mi-am lăsat ghiozdanul?",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Bunicule, ai văzut unde mi-am lăsat ghiozdanul?"
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "3_dialog_natural_fara_indicatii",
+   "id": "L02_bunicul",
+   "character": "bunicul",
+   "text": "L-am pus pe scaun, lângă ușă. Ca de obicei.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "L-am pus pe scaun, lângă ușă. Ca de obicei.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "L-am pus pe scaun, lângă ușă.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     },
+     {
+      "type": "speech",
+      "text": "Ca de obicei.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 8,
+    "text": "L-am pus pe scaun, lângă ușă. Ca de obicei."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "3_dialog_natural_fara_indicatii",
+   "id": "L03_maia",
+   "character": "maia",
+   "text": "Ura, l-am găsit! Mulțumesc mult!",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Ura, l-am găsit! Mulțumesc mult!",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Ura, l-am găsit!",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.7,
+      "why": "cuvinte: ura; punctuație „!”"
+     },
+     {
+      "type": "speech",
+      "text": "Mulțumesc mult!",
+      "state": "exclamatie",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.45,
+      "why": "semn de exclamare"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 9,
+    "text": "Ura, l-am găsit!",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "happy": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 9,
+      "text": "Ura, l-am găsit!",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "happy": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 9,
+      "text": "Mulțumesc mult!",
+      "emotion_enabled": true,
+      "emotion_sliders": {},
+      "emotion_arousal": 1,
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "3_dialog_natural_fara_indicatii",
+   "id": "L04_bunicul",
+   "character": "bunicul",
+   "text": "Cu plăcere. Dar data viitoare caută-l singură.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Cu plăcere. Dar data viitoare caută-l singură.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Cu plăcere.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     },
+     {
+      "type": "speech",
+      "text": "Dar data viitoare caută-l singură.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 10,
+    "text": "Cu plăcere. Dar data viitoare caută-l singură."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "3_dialog_natural_fara_indicatii",
+   "id": "L05_maia",
+   "character": "maia",
+   "text": "Of, bine... Promit.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Of, bine... Promit.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Of, bine...",
+      "state": "tristete",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.55,
+      "why": "cuvinte: of; punctuație „...”"
+     },
+     {
+      "type": "speech",
+      "text": "Promit.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 11,
+    "text": "Of, bine...",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "sad": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 11,
+      "text": "Of, bine...",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "sad": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 11,
+      "text": "Promit."
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "4_dialog_ironie_surpriza_ras_pauze",
+   "id": "L01_maia",
+   "character": "maia",
+   "text": "[surprins] Bunicule, ai mâncat toată plăcinta?!",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[surprins] Bunicule, ai mâncat toată plăcinta?!",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Bunicule, ai mâncat toată plăcinta?!",
+      "state": "surpriza",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Bunicule, ai mâncat toată plăcinta?!",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "surprised": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "4_dialog_ironie_surpriza_ras_pauze",
+   "id": "L02_bunicul",
+   "character": "bunicul",
+   "text": "[ironic] Eu? [pauză 400 ms] Nici nu știam că avem plăcintă.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[ironic] Eu? [pauză 400 ms] Nici nu știam că avem plăcintă.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Eu?",
+      "state": "ironie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "pause",
+      "ms": 400
+     },
+     {
+      "type": "speech",
+      "text": "Nici nu știam că avem plăcintă.",
+      "state": "ironie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 8,
+    "text": "Eu?",
+    "emotion_enabled": true,
+    "emotion_sliders": {},
+    "emotion_valence": -0.3,
+    "emotion_arousal": -0.2,
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 8,
+      "text": "Eu?",
+      "emotion_enabled": true,
+      "emotion_sliders": {},
+      "emotion_valence": -0.3,
+      "emotion_arousal": -0.2,
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 400
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 8,
+      "text": "Nici nu știam că avem plăcintă.",
+      "emotion_enabled": true,
+      "emotion_sliders": {},
+      "emotion_valence": -0.3,
+      "emotion_arousal": -0.2,
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [
+    "starea „ironie” este aproximată prin valență/excitare"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "4_dialog_ironie_surpriza_ras_pauze",
+   "id": "L03_maia",
+   "character": "maia",
+   "text": "[sarcastic] Sigur. Și firimiturile de pe mustață au venit singure.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[sarcastic] Sigur. Și firimiturile de pe mustață au venit singure.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Sigur.",
+      "state": "sarcasm",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "speech",
+      "text": "Și firimiturile de pe mustață au venit singure.",
+      "state": "sarcasm",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 9,
+    "text": "Sigur. Și firimiturile de pe mustață au venit singure.",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "angry": 0.3
+    },
+    "emotion_valence": -0.5,
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "warnings": [
+    "starea „sarcasm” este aproximată prin valență/excitare"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "4_dialog_ironie_surpriza_ras_pauze",
+   "id": "L04_bunicul",
+   "character": "bunicul",
+   "text": "[râde] [vesel] Bine, bine, m-ai prins! [pauză 300 ms] [șoptit] Dar a mai rămas o bucată în cămară.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[râde] [vesel] Bine, bine, m-ai prins! [pauză 300 ms] [șoptit] Dar a mai rămas o bucată în cămară.",
+    "segments": [
+     {
+      "type": "event",
+      "event": "ras"
+     },
+     {
+      "type": "speech",
+      "text": "Bine, bine, m-ai prins!",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "pause",
+      "ms": 300
+     },
+     {
+      "type": "speech",
+      "text": "Dar a mai rămas o bucată în cămară.",
+      "state": "soapta",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 10,
+    "text": "Ha-ha-ha! Bine, bine, m-ai prins!",
+    "emotion_enabled": true,
+    "emotion_sliders": {
+     "happy": 1
+    },
+    "emotion_cfg_scale": 1.5,
+    "accurate_mode": false
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 10,
+      "text": "Ha-ha-ha! Bine, bine, m-ai prins!",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "happy": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 300
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 10,
+      "text": "Dar a mai rămas o bucată în cămară."
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [
+    "evenimentul „ras” este aproximat prin text rostit („Ha-ha-ha!”)",
+    "starea „soapta” nu există în ZONOS2; se citește neutru"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "4_dialog_ironie_surpriza_ras_pauze",
+   "id": "L05_maia",
+   "character": "maia",
+   "text": "[ezitant] Păi... [pauză scurtă] [vesel] atunci o împărțim!",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "[ezitant] Păi... [pauză scurtă] [vesel] atunci o împărțim!",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Păi...",
+      "state": "ezitare",
+      "intensity": 1,
+      "source": "indicatie"
+     },
+     {
+      "type": "pause",
+      "ms": 300
+     },
+     {
+      "type": "speech",
+      "text": "atunci o împărțim!",
+      "state": "bucurie",
+      "intensity": 1,
+      "source": "indicatie"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 11,
+    "text": "Păi..."
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 11,
+      "text": "Păi..."
+     },
+     "gapMs": 300
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 11,
+      "text": "atunci o împărțim!",
+      "emotion_enabled": true,
+      "emotion_sliders": {
+       "happy": 1
+      },
+      "emotion_cfg_scale": 1.5,
+      "accurate_mode": false
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [
+    "starea „ezitare” nu există în ZONOS2; se citește neutru"
+   ],
+   "session": 1
+  },
+  {
+   "lot": "7_accent",
+   "id": "maia/a_maine",
+   "character": "maia",
+   "text": "Eu am spus *mâine*, nu azi.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Eu am spus *mâine*, nu azi.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Eu am spus mâine, nu azi.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii",
+      "emphasis": [
+       "mâine"
+      ]
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Eu am spus mâine, nu azi."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "7_accent",
+   "id": "maia/b_eu",
+   "character": "maia",
+   "text": "*Eu* am spus mâine, nu azi.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "*Eu* am spus mâine, nu azi.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Eu am spus mâine, nu azi.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii",
+      "emphasis": [
+       "Eu"
+      ]
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Eu am spus mâine, nu azi."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "7_accent",
+   "id": "maia/c_fara",
+   "character": "maia",
+   "text": "Eu am spus mâine, nu azi.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Eu am spus mâine, nu azi.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Eu am spus mâine, nu azi.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Eu am spus mâine, nu azi."
+   },
+   "warnings": [],
+   "session": 1
+  },
+  {
+   "lot": "9_pauze",
+   "id": "maia/pauze",
+   "character": "maia",
+   "text": "Unu. [pauză 500 ms] Doi. [pauză 1 s] Trei. [pauză 2 s] Patru.",
+   "plan": {
+    "version": "sunet.plan/0.1",
+    "text": "Unu. [pauză 500 ms] Doi. [pauză 1 s] Trei. [pauză 2 s] Patru.",
+    "segments": [
+     {
+      "type": "speech",
+      "text": "Unu.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     },
+     {
+      "type": "pause",
+      "ms": 500
+     },
+     {
+      "type": "speech",
+      "text": "Doi.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     },
+     {
+      "type": "pause",
+      "ms": 1000
+     },
+     {
+      "type": "speech",
+      "text": "Trei.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     },
+     {
+      "type": "pause",
+      "ms": 2000
+     },
+     {
+      "type": "speech",
+      "text": "Patru.",
+      "state": "neutru",
+      "intensity": 1,
+      "source": "auto",
+      "confidence": 0.5,
+      "why": "fără indicii"
+     }
+    ],
+    "warnings": []
+   },
+   "request": {
+    "language": "ro",
+    "stream": false,
+    "format": "wav",
+    "seed": 7,
+    "text": "Unu."
+   },
+   "chunks": [
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Unu."
+     },
+     "gapMs": 500
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Doi."
+     },
+     "gapMs": 1000
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Trei."
+     },
+     "gapMs": 2000
+    },
+    {
+     "request": {
+      "language": "ro",
+      "stream": false,
+      "format": "wav",
+      "seed": 7,
+      "text": "Patru."
+     },
+     "gapMs": 0
+    }
+   ],
+   "warnings": [],
+   "session": 1
+  }
+ ]
+}

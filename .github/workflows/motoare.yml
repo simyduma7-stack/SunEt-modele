@@ -43,9 +43,39 @@ jobs:
           [ -f gguf/gguf/backbone-ptq.gguf ] || hf download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/spk-encoder.gguf gguf/steer.gguf --local-dir gguf
           ls -la gguf/gguf; du -sh gguf/gguf
       - name: Generare + măsurare timp/memorie
-        run: python motoare/zonos3/run.py z3/servers/ggml/build gguf/gguf motoare-in/jobs_zonos3.json motoare-in/refs motoare-out/zonos3
+        env: { LACI: "ro=z3/assets/laci_heads/zonos3_mini_heads_ro.json" }
+        run: pip install -q numpy soundfile && python motoare/zonos3/run.py z3/servers/ggml/build gguf/gguf motoare-in/jobs_zonos3.json motoare-in/refs motoare-out/zonos3
       - name: Publică rezultatele
         if: always()
         run: |
           git config user.name "motoare-bot"; git config user.email "motoare-bot@users.noreply.github.com"
-          git add motoare-out && git commit -qm "Experiment 02: ZONOS3-Mini" && git pull -q --rebase && git push -q || echo "nimic nou"
+          git add motoare-out && git commit -qm "Experiment 02: ZONOS3-Mini" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done || echo "nimic nou"
+
+  zonos2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sursa zonos2.cpp la un commit fix
+        run: |
+          git init z2 && cd z2 && git remote add origin https://github.com/Zyphra/zonos2.cpp
+          GIT_LFS_SKIP_SMUDGE=1 git fetch -q --depth 1 origin 66b8005eeec16c068cdc8c4f43f7014682e1f4cb && git checkout -q FETCH_HEAD
+          git submodule update --init --depth 1 ggml
+      - name: Compilare CPU
+        run: |
+          sudo apt-get -qq install -y ffmpeg cmake >/dev/null
+          cd z2 && cmake -B build -DCMAKE_BUILD_TYPE=Release >/dev/null && cmake --build build -j4 2>&1 | tail -3; ls build | grep -E "zonos2|cli"
+      - name: Modelul GGUF Q6_K + DAC + codorul de vorbitor
+        run: |
+          df -h . | tail -1; pip install -q "huggingface_hub[cli]" numpy soundfile
+          hf download Zyphra/ZONOS2-GGUF --include "*q6_k*" "*dac*" "*spk*" "*.json" "*.md" --local-dir g2 | tail -2
+          find g2 -type f -printf "%s %p\n" | sort -n | tail -12
+      - name: Generare + măsurare timp/memorie
+        run: |
+          export Z2_MODEL=$(find g2 -name "*q6_k*.gguf" | head -1) Z2_DAC=$(find g2 -name "*dac*.gguf" | head -1) Z2_SPK=$(find g2 -name "*spk*.gguf" | head -1) Z2_EMO=z2/emotion_directions
+          echo "$Z2_MODEL $Z2_DAC $Z2_SPK"; python motoare/zonos2/run.py z2/build g2 motoare-in/jobs_zonos2.json motoare-in/refs motoare-out/zonos2
+      - name: Publică rezultatele
+        if: always()
+        run: |
+          git config user.name "motoare-bot"; git config user.email "motoare-bot@users.noreply.github.com"
+          git add motoare-out && git commit -qm "Experiment 02: ZONOS2" && for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done || echo "nimic nou"

@@ -1,6 +1,7 @@
 """Experimentul 02 — rulează toate cererile pe ZONOS3-Mini (zonos3.cpp, CPU) și măsoară timpii și memoria.
 Folosire: python run.py <dir_build> <dir_gguf> <jobs.json> <dir_refs> <dir_out>"""
-import base64, json, os, subprocess, sys, time, urllib.request, urllib.error, wave
+import base64, io, json, os, subprocess, sys, time, urllib.request, urllib.error, wave
+import numpy as np, soundfile as sf
 
 BUILD, GGUF, JOBS, REFS, OUT = sys.argv[1:6]
 PORT = 1919
@@ -28,7 +29,7 @@ for f in sorted(os.listdir(REFS)):
 
 def serve():
     t = time.time()
-    p = subprocess.Popen([f'{BUILD}/zonos3-server', f'{GGUF}/backbone-ptq.gguf', '--port', str(PORT), '--cpu'],
+    p = subprocess.Popen([f'{BUILD}/zonos3-server', f'{GGUF}/backbone-ptq.gguf', '--port', str(PORT), '--cpu'] + (['--laci-heads', os.environ['LACI']] if os.environ.get('LACI') else []),
                          stdout=open(f'{OUT}/server.log', 'a'), stderr=subprocess.STDOUT)
     for _ in range(600):
         try: http('GET', '/v2/capabilities'); break
@@ -45,10 +46,17 @@ for session in (1, 2):
         dst = f"{OUT}/{j['lot']}/{j['id']}.wav"; os.makedirs(os.path.dirname(dst), exist_ok=True)
         t = time.time(); rec = {'lot': j['lot'], 'id': j['id'], 'session': session}
         try:
-            wav, hd = http('POST', '/v2/generate', req); open(dst, 'wb').write(wav)
-            with wave.open(dst) as w: dur = w.getnframes() / w.getframerate()
+            parts = j.get('chunks') or [{'request': j['request'], 'gapMs': 0}]; out = []; hd = {}
+            for c in parts:
+                r = dict(c['request']); r['speaker_embedding_base64'] = emb[j['character']]
+                wav, hd = http('POST', '/v2/generate', r); y, sr = sf.read(io.BytesIO(wav), dtype='float32')
+                if len(parts) > 1:  # liniștea exactă cerută: tăiem liniștea proprie a bucății și inserăm pauza cerută
+                    e = np.abs(y) > 10 ** (-45 / 20) * max(1e-4, np.abs(y).max()); idx = np.where(e)[0]
+                    if len(idx): y = y[max(0, idx[0] - int(.02 * sr)): idx[-1] + int(.04 * sr)]
+                out += [y, np.zeros(int(c.get('gapMs', 0) * sr / 1000), np.float32)]
+            y = np.concatenate(out); sf.write(dst, y, sr, subtype='PCM_16'); dur = len(y) / sr
             rec.update(ok=True, gen_s=round(time.time() - t, 2), audio_s=round(dur, 2), rtf=round((time.time() - t) / dur, 2), seed=hd.get('X-Seed'),
-                       span_follow=hd.get('X-Control-Span-Follow'))
+                       span_follow=hd.get('X-Control-Span-Follow'), chunks=len(parts))
         except urllib.error.HTTPError as e:
             rec.update(ok=False, error=f'{e.code} {e.read().decode()[:400]}')
         except Exception as e:
