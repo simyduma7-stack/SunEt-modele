@@ -1,0 +1,128 @@
+{
+ "engine": "zonos3-mini",
+ "cpu": 4,
+ "jobs": [
+  {
+   "lot": "P_dialog_pod",
+   "id": "01_maia",
+   "session": 1,
+   "ok": true,
+   "gen_s": 7.15,
+   "audio_s": 3.8,
+   "rtf": 1.88,
+   "seed": "7",
+   "span_follow": "rate",
+   "chunks": 1
+  },
+  {
+   "lot": "P_dialog_pod",
+   "id": "02_bunic",
+   "session": 1,
+   "ok": true,
+   "gen_s": 4.71,
+   "audio_s": 2.89,
+   "rtf": 1.63,
+   "seed": "7",
+   "span_follow": null,
+   "chunks": 2
+  },
+  {
+   "lot": "P_dialog_pod",
+   "id": "03_maia",
+   "session": 1,
+   "ok": true,
+   "gen_s": 4.3,
+   "audio_s": 5.27,
+   "rtf": 0.82,
+   "seed": "7",
+   "span_follow": "rate",
+   "chunks": 1
+  },
+  {
+   "lot": "P_dialog_pod",
+   "id": "04_bunic",
+   "session": 1,
+   "ok": true,
+   "gen_s": 6.72,
+   "audio_s": 8.47,
+   "rtf": 0.79,
+   "seed": "7",
+   "span_follow": "rate",
+   "chunks": 1
+  },
+  {
+   "lot": "P_dialog_pod",
+   "id": "05_maia",
+   "session": 1,
+   "ok": true,
+   "gen_s": 6.49,
+   "audio_s": 5.55,
+   "rtf": 1.17,
+   "seed": "7",
+   "span_follow": null,
+   "chunks": 3
+  },
+  {
+   "lot": "P_dialog_pod",
+   "id": "06_bunic",
+   "session": 1,
+   "ok": true,
+   "gen_s": 4.11,
+   "audio_s": 5.0,
+   "rtf": 0.82,
+   "seed": "7",
+   "span_follow": "rate",
+   "chunks": 1
+  },
+  {
+   "lot": "P_dialog_pod",
+   "id": "07_maia",
+   "session": 1,
+   "ok": true,
+   "gen_s": 4.47,
+   "audio_s": 5.4,
+   "rtf": 0.83,
+   "seed": "7",
+   "span_follow": "rate",
+   "chunks": 1
+  },
+  {
+   "lot": "P_dialog_pod",
+   "id": "08_bunic",
+   "session": 1,
+   "ok": true,
+   "gen_s": 5.66,
+   "audio_s": 5.5,
+   "rtf": 1.03,
+   "seed": "7",
+   "span_follow": null,
+   "chunks": 2
+  },
+  {
+   "lot": "P_dialog_pod",
+   "id": "09_maia",
+   "session": 1,
+   "ok": true,
+   "gen_s": 4.0,
+   "audio_s": 4.8,
+   "rtf": 0.83,
+   "seed": "7",
+   "span_follow": "rate",
+   "chunks": 1
+  }
+ ],
+ "sessions": [
+  {
+   "session": 1,
+   "load_s": 5.0,
+   "rss_after_load_mb": 2031,
+   "peak_rss_mb": 2212
+  },
+  {
+   "session": 2,
+   "load_s": 4.0,
+   "rss_after_load_mb": 1979,
+   "peak_rss_mb": 1979
+  }
+ ]
+}
