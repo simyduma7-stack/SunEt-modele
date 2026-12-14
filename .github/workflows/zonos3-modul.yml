@@ -21,7 +21,7 @@ jobs:
       - name: Modele (Hugging Face, Apache-2.0)
         run: |
           pip install -q "huggingface_hub[cli]"
-          hf download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/spk-encoder.gguf --local-dir hf
+          hf download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/spk-encoder.gguf gguf/steer.gguf --local-dir hf
           git init z3 && cd z3 && git remote add origin https://github.com/Zyphra/ZONOS3-Mini
           GIT_LFS_SKIP_SMUDGE=1 git fetch -q --depth 1 origin $Z3_COMMIT && git checkout -q FETCH_HEAD && cd ..
           mkdir -p rel && mv hf/gguf/*.gguf rel/ && cp z3/assets/laci_heads/zonos3_mini_heads_ro.json rel/laci_ro.json

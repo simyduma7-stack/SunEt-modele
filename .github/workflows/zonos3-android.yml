@@ -67,7 +67,7 @@ jobs:
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android/sdk/ndk /opt/ghc /usr/local/.ghcup /usr/share/swift /usr/local/share/boost /opt/hostedtoolcache/CodeQL || true
           df -h /home/runner
       - uses: actions/cache@v4
-        with: { path: gguf, key: z3gguf-android-v1 }
+        with: { path: gguf, key: z3gguf-android-v2 }
       - name: Modelele GGUF (Zyphra/ZONOS3-Mini, Apache-2.0)
         run: |
           pip install -q "huggingface_hub[cli]" numpy soundfile
@@ -115,7 +115,7 @@ jobs:
       - name: Generare și timpi
         run: |
           pip install -q "huggingface_hub[cli]" numpy soundfile
-          hf download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/spk-encoder.gguf --local-dir gguf >/dev/null
+          hf download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/spk-encoder.gguf gguf/steer.gguf --local-dir gguf >/dev/null
           B=z3/servers/ggml/build G=gguf/gguf; mkdir -p z3-arm
           /usr/bin/time -v $B/spk-encoder-cli $G/spk-encoder.gguf --audio motoare/zonos3-android/maia_ref.npy z3-out-emb.npy --cpu 2>&1 | grep -E "embedded|Maximum resident"
           mkdir -p z3-out && cp z3-out-emb.npy z3-out/maia.embedding.npy

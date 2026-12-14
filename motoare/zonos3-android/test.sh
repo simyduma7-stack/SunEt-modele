@@ -6,7 +6,7 @@ D=/data/local/tmp/z3; OUT=z3-out; mkdir -p $OUT
 adb shell getprop ro.product.cpu.abi; adb shell cat /proc/meminfo | head -3 | tee $OUT/meminfo.txt
 adb shell mkdir -p $D
 adb push out/x86_64/zonos3-server out/x86_64/spk-encoder-cli $D/ >/dev/null
-adb push gguf/gguf/backbone-ptq.gguf gguf/gguf/zac-keep2.gguf gguf/gguf/spk-encoder.gguf $D/ | tail -1
+adb push gguf/gguf/backbone-ptq.gguf gguf/gguf/zac-keep2.gguf gguf/gguf/spk-encoder.gguf gguf/gguf/steer.gguf $D/ | tail -1
 adb push motoare/zonos3-android/maia_ref.npy $D/
 adb push z3/assets/laci_heads/zonos3_mini_heads_ro.json $D/laci_ro.json >/dev/null
 adb shell chmod 755 $D/zonos3-server $D/spk-encoder-cli
