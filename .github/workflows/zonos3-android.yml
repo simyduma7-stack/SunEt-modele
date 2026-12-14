@@ -45,7 +45,7 @@ jobs:
         run: |
           cd z3/servers/ggml
           cmake -B build -G "Unix Makefiles" -DCMAKE_TOOLCHAIN_FILE=$NDK/build/cmake/android.toolchain.cmake -DANDROID_ABI=${{ matrix.abi }} -DANDROID_PLATFORM=android-$API \
-            -DCMAKE_BUILD_TYPE=Release -DRUST_TARGET=${{ matrix.rust }} -DGGML_NATIVE=OFF -DGGML_OPENMP=OFF -DGGML_LLAMAFILE=ON -DBUILD_TESTING=OFF ${{ matrix.ggml }}
+            -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DRUST_TARGET=${{ matrix.rust }} -DGGML_NATIVE=OFF -DGGML_OPENMP=OFF -DGGML_LLAMAFILE=ON -DBUILD_TESTING=OFF ${{ matrix.ggml }}
           cmake --build build -j4 --target zonos3-server spk-encoder-cli 2>&1 | tail -15
           mkdir -p ../../../out/${{ matrix.abi }}
           for b in zonos3-server spk-encoder-cli; do $NDK/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-strip build/$b -o ../../../out/${{ matrix.abi }}/$b; done
@@ -57,7 +57,7 @@ jobs:
   emulator:
     needs: build
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
