@@ -98,3 +98,39 @@ jobs:
             z3-out
             z3-android.log
             gguf-sha256.txt
+
+  arm64-linux:
+    # Estimare de viteză pe un procesor ARM64 real (Linux, nu Android): aceeași compilare ggml, aceleași cereri.
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilare (ARM64 Linux, armv8.2-a+dotprod+fp16, ca pe telefon)
+        run: |
+          git init z3 && cd z3 && git remote add origin https://github.com/Zyphra/ZONOS3-Mini
+          GIT_LFS_SKIP_SMUDGE=1 git fetch -q --depth 1 origin $Z3_COMMIT && git checkout -q FETCH_HEAD
+          git submodule update --init --depth 1 servers/ggml/ggml third_party/zyphra-textnorm
+          cd servers/ggml && cmake -B build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DGGML_OPENMP=OFF -DGGML_CPU_ARM_ARCH=armv8.2-a+dotprod+fp16 >/dev/null
+          cmake --build build -j4 --target zonos3-server spk-encoder-cli 2>&1 | tail -3; nproc; lscpu | grep -E "Model name|Flags" | head -2
+      - name: Generare și timpi
+        run: |
+          pip install -q "huggingface_hub[cli]" numpy soundfile
+          hf download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/spk-encoder.gguf --local-dir gguf >/dev/null
+          B=z3/servers/ggml/build G=gguf/gguf; mkdir -p z3-arm
+          /usr/bin/time -v $B/spk-encoder-cli $G/spk-encoder.gguf --audio motoare/zonos3-android/maia_ref.npy z3-out-emb.npy --cpu 2>&1 | grep -E "embedded|Maximum resident"
+          mkdir -p z3-out && cp z3-out-emb.npy z3-out/maia.embedding.npy
+          (cd $G && /usr/bin/time -v ../../$B/zonos3-server backbone-ptq.gguf --port 1919 --cpu --laci-heads ro=../../z3/assets/laci_heads/zonos3_mini_heads_ro.json > ../../z3-arm/server.log 2>&1 &)
+          for i in $(seq 1 900); do curl -sf http://127.0.0.1:1919/v2/capabilities >/dev/null && break; sleep 1; done; echo "pornit după $i s"
+          python3 - <<'PY'
+          import base64, json, time, urllib.request, io, soundfile as sf
+          emb = base64.b64encode(open('z3-out/maia.embedding.npy', 'rb').read()).decode()
+          for c in json.load(open('motoare/zonos3-android/cereri.json')):
+              r = dict(c['request']); r['speaker_embedding_base64'] = emb; t = time.time()
+              w = urllib.request.urlopen(urllib.request.Request('http://127.0.0.1:1919/v2/generate', data=json.dumps(r, ensure_ascii=False).encode(), headers={'Content-Type': 'application/json'}), timeout=3000).read()
+              y, sr = sf.read(io.BytesIO(w)); dt = time.time() - t; open(f'z3-arm/{c["id"]}.wav', 'wb').write(w)
+              print(dict(id=c['id'], gen_s=round(dt, 1), audio_s=round(len(y) / sr, 2), rtf=round(dt / (len(y) / sr), 2)), flush=True)
+          PY
+          grep -E "VmHWM|VmRSS" /proc/$(pgrep zonos3-server)/status; pkill zonos3-server; sleep 2; tail -5 z3-arm/server.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: z3-arm64-linux, path: z3-arm }

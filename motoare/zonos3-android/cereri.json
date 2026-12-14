@@ -1,5 +1,18 @@
 [
  {
+  "id": "scurt_neutru",
+  "request": {
+   "language": "ro",
+   "stream": false,
+   "format": "wav",
+   "speaker_mode": "embedding",
+   "seed": 7,
+   "text": "Bună ziua!",
+   "laci": true,
+   "max_tokens": 40
+  }
+ },
+ {
   "id": "maia_01_neutru",
   "request": {
    "language": "ro",

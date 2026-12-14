@@ -19,7 +19,7 @@ adb shell "cd $D && ./spk-encoder-cli spk-encoder.gguf --audio maia_ref.npy maia
 echo "amprenta_s=$(echo "$(date +%s.%N) - $T0" | bc)" | tee -a $OUT/amprenta.log
 adb pull $D/maia.npy $OUT/maia.embedding.npy
 
-for S in 1 2; do
+for S in 1; do
   echo "== sesiunea $S: pornire server"
   T0=$(date +%s.%N)
   timeout 30 adb shell "cd $D && setsid nohup ./zonos3-server backbone-ptq.gguf --port 1919 --cpu --laci-heads ro=laci_ro.json > server$S.log 2>&1 < /dev/null &" || true
@@ -28,16 +28,16 @@ for S in 1 2; do
   if [ $ok = 0 ]; then echo "PORNIRE EȘUATĂ"; adb shell cat $D/server$S.log | tail -30 | tee $OUT/server$S.log; continue; fi
   echo "incarcare_s=$(echo "$(date +%s.%N) - $T0" | bc)" | tee $OUT/sesiune$S.txt
   PID=$(adb shell pidof zonos3-server | tr -d '\r'); echo "pid=$PID" | tee -a $OUT/sesiune$S.txt
-  adb shell grep -E "VmRSS|VmHWM" /proc/$PID/status | tee -a $OUT/sesiune$S.txt
+  timeout 10 adb shell cat /proc/$PID/status | grep -E 'VmRSS|VmHWM' | tee -a $OUT/sesiune$S.txt
   python3 - "$S" <<'PY'
 import base64, json, sys, time, urllib.request, io, soundfile as sf
 S = sys.argv[1]; emb = base64.b64encode(open('z3-out/maia.embedding.npy', 'rb').read()).decode()
 res = []
-for c in json.load(open('motoare/zonos3-android/cereri.json'))[: (4 if S == '1' else 2)]:
+for c in json.load(open('motoare/zonos3-android/cereri.json'))[: (2 if S == '1' else 1)]:
     r = dict(c['request']); r['speaker_embedding_base64'] = emb; t = time.time()
     try:
         req = urllib.request.Request('http://127.0.0.1:1919/v2/generate', data=json.dumps(r, ensure_ascii=False).encode(), headers={'Content-Type': 'application/json'})
-        w = urllib.request.urlopen(req, timeout=900).read(); y, sr = sf.read(io.BytesIO(w)); dt = time.time() - t
+        w = urllib.request.urlopen(req, timeout=2400).read(); y, sr = sf.read(io.BytesIO(w)); dt = time.time() - t
         open(f'z3-out/s{S}_{c["id"]}.wav', 'wb').write(w); rec = dict(id=c['id'], ok=True, gen_s=round(dt, 1), audio_s=round(len(y) / sr, 2), rtf=round(dt / (len(y) / sr), 2))
     except Exception as e:
         rec = dict(id=c['id'], ok=False, error=repr(e)[:300], gen_s=round(time.time() - t, 1))
