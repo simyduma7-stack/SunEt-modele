@@ -1,0 +1,42 @@
+name: Modul ZONOS3-Mini (modele GGUF + programe Android)
+# Publică release-ul `zonos3-mini-v1`: modelele Zyphra/ZONOS3-Mini (Apache-2.0) la un commit fix al depozitului HF,
+# capetele LACI pentru română și programele Android compilate de zonos3-android.yml. Fiecare fișier cu SHA-256.
+on:
+  workflow_dispatch:
+    inputs:
+      build_run: { description: 'ID-ul rulării zonos3-android.yml cu programele testate', required: true }
+
+permissions:
+  contents: write
+  actions: read
+
+env:
+  Z3_COMMIT: 77a3bafdeb2eb2b99d1c15d2bf3339b6062bfc74
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Modele (Hugging Face, Apache-2.0)
+        run: |
+          pip install -q "huggingface_hub[cli]"
+          hf download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/spk-encoder.gguf --local-dir hf
+          git init z3 && cd z3 && git remote add origin https://github.com/Zyphra/ZONOS3-Mini
+          GIT_LFS_SKIP_SMUDGE=1 git fetch -q --depth 1 origin $Z3_COMMIT && git checkout -q FETCH_HEAD && cd ..
+          mkdir -p rel && mv hf/gguf/*.gguf rel/ && cp z3/assets/laci_heads/zonos3_mini_heads_ro.json rel/laci_ro.json
+          cp z3/LICENSE rel/LICENSE-ZONOS3.txt 2>/dev/null || true
+      - name: Programele Android (din rularea testată)
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          for abi in arm64-v8a x86_64; do
+            gh run download ${{ inputs.build_run }} -n z3-$abi -D bin-$abi
+            cp bin-$abi/$abi/zonos3-server rel/libzonos3server-$abi.so; cp bin-$abi/$abi/spk-encoder-cli rel/libz3spk-$abi.so
+          done
+      - name: Release
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          cd rel
+          printf 'ZONOS3-Mini (Zyphra) — greutăți Apache-2.0, cod MIT. Sursa: https://huggingface.co/Zyphra/ZONOS3-Mini și https://github.com/Zyphra/ZONOS3-Mini @ %s\nProgramele Android: zonos3.cpp compilat cu Android NDK (ggml static, CPU).\n' "$Z3_COMMIT" > MODEL_CARD
+          sha256sum * > SHA256SUMS.txt; cat SHA256SUMS.txt; ls -la
+          gh release create zonos3-mini-v1 * --title "Modul SunEt: ZONOS3-Mini v1" --notes "Modul opțional SunEt Multimotor. Verificați SHA256SUMS.txt." || gh release upload zonos3-mini-v1 * --clobber
