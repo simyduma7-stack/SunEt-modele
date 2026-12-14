@@ -22,9 +22,9 @@ adb pull $D/maia.npy $OUT/maia.embedding.npy
 for S in 1 2; do
   echo "== sesiunea $S: pornire server"
   T0=$(date +%s.%N)
-  adb shell "cd $D && nohup ./zonos3-server backbone-ptq.gguf --port 1919 --cpu --laci-heads ro=laci_ro.json > server$S.log 2>&1 &"
+  timeout 30 adb shell "cd $D && setsid nohup ./zonos3-server backbone-ptq.gguf --port 1919 --cpu --laci-heads ro=laci_ro.json > server$S.log 2>&1 < /dev/null &" || true
   adb forward tcp:1919 tcp:1919
-  ok=0; for i in $(seq 1 900); do curl -sf http://127.0.0.1:1919/v2/capabilities >/dev/null && { ok=1; break; }; adb shell pidof zonos3-server >/dev/null || { echo "serverul s-a oprit"; break; }; sleep 1; done
+  ok=0; for i in $(seq 1 900); do curl -sf http://127.0.0.1:1919/v2/capabilities >/dev/null && { ok=1; break; }; timeout 10 adb shell pidof zonos3-server >/dev/null || { echo "serverul s-a oprit"; break; }; [ $((i % 30)) = 0 ] && timeout 10 adb shell tail -2 $D/server$S.log; sleep 1; done
   if [ $ok = 0 ]; then echo "PORNIRE EȘUATĂ"; adb shell cat $D/server$S.log | tail -30 | tee $OUT/server$S.log; continue; fi
   echo "incarcare_s=$(echo "$(date +%s.%N) - $T0" | bc)" | tee $OUT/sesiune$S.txt
   PID=$(adb shell pidof zonos3-server | tr -d '\r'); echo "pid=$PID" | tee -a $OUT/sesiune$S.txt
